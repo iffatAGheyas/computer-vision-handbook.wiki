@@ -27,11 +27,6 @@ A **grayscale image** records only light intensity—no colour. Each pixel value
 [ 90   100  255 ]
 ```
 
-![image](https://github.com/user-attachments/assets/5a8a4bf9-f539-4a0c-848e-99d616dbecd4)
-
-
- 
-
   
 **Example (single pixel):**
 
