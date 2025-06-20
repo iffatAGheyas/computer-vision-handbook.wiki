@@ -44,6 +44,8 @@ Rain “floods” each valley; where floods meet, dams form—these dams become 
 7. **Label markers** with `cv2.connectedComponents()`  
 8. **Apply** `cv2.watershed()` → boundaries marked as –1  
 
+### Python Code: Watershed Example
+
 ```python
 import cv2
 import numpy as np
@@ -91,4 +93,14 @@ plt.title("Watershed Segmentation")
 plt.axis("off")
 plt.show()
 ```
+![image](https://github.com/user-attachments/assets/f712d7b0-c54f-4f43-8371-f4e34326e64d)
+
+✅ **Summary: Region Growing vs Watershed**
+
+| Feature               | Region Growing              | Watershed                        |
+|-----------------------|-----------------------------|----------------------------------|
+| **Type**              | Seed-based expansion        | Topographic flooding             |
+| **Requires Seed**     | ✅ Yes (manual or auto)      | ✅ Yes (foreground/background)    |
+| **Boundary Sharpness**| ❌ Not always sharp         | ✅ Sharp contour boundaries       |
+| **OpenCV Support**    | ❌ Custom implementation     | ✅ `cv2.watershed()`              |
 
