@@ -145,7 +145,39 @@ G(1,1) = 10⋅1 + 20⋅0 + 30⋅(-1)
        + 70⋅1 + 80⋅0 + 90⋅(-1)
        = (10 - 30) + (40 - 60) + (70 - 90)
        = -60
-```text
+```
+
 
 ### 🧪 Python Code: Correlation with OpenCV
+```python
+import cv2
+import numpy as np
+import matplotlib.pyplot as plt
+
+# Load image in grayscale
+img = cv2.imread('bird.jpg', cv2.IMREAD_GRAYSCALE)
+
+# Define a kernel (like a Sobel X)
+kernel = np.array([[1, 0, -1],
+                   [1, 0, -1],
+                   [1, 0, -1]], dtype=np.float32)
+
+# Apply correlation using filter2D (no kernel flip)
+correlated = cv2.filter2D(img, -1, kernel)
+
+# Show result
+plt.figure(figsize=(10, 4))
+plt.subplot(1, 2, 1)
+plt.imshow(img, cmap='gray')
+plt.title("Original")
+plt.axis("off")
+
+plt.subplot(1, 2, 2)
+plt.imshow(correlated, cmap='gray')
+plt.title("Correlation Output")
+plt.axis("off")
+plt.tight_layout()
+plt.show()
+```
+![image](https://github.com/user-attachments/assets/5c2d47b1-cb6d-4023-8d52-fc9cc3ff2c04)
 
