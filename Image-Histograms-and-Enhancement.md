@@ -152,9 +152,10 @@ Low-contrast images often have pixel values cramped into a narrow band (e.g. 0â€
   Probability of intensity `i` over all `N` pixels
 
 - **Cumulative Distribution Function (CDF)**  
-  ```text
-  
-![image](https://github.com/user-attachments/assets/c00cf551-2ec8-4cad-a508-727121caceac)
-
+```text
+CDF(i) = Î£_{j=0}^i p(j)
 ```
+
+
+
 
