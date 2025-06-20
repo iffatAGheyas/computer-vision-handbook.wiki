@@ -25,7 +25,6 @@ A **grayscale image** records only light intensity—no colour. Each pixel value
 ![image](https://github.com/user-attachments/assets/5a8a4bf9-f539-4a0c-848e-99d616dbecd4)
 
 
-
  
 
   
@@ -36,12 +35,21 @@ Red:   120
 Green:  80  
 Blue:   20  
 ``` 
+### 4. 🧰 Other Image Formats (You’ll Encounter Later)
+
+- **HSV** (Hue, Saturation, Value) — better for colour-based processing  
+- **YCrCb**, **Lab** — used in broadcasting and professional vision pipelines  
+- **Binary** — simple two-level (e.g. thresholded) images  
+
+---
+
+### 🔄 Summary
+
+| Term        | Description                                          |
 | ----------- | ---------------------------------------------------- |
 | **Pixel**      | Smallest unit of an image                            |
 | **Grayscale**  | 2D matrix of brightness values (0–255)               |
 | **RGB Image**  | Stack of three grayscale matrices (R, G & B channels) |
 | **Sensor**     | Hardware that captures light and converts it to data |
 | **Resolution** | Image dimensions in pixels (e.g. 1920 × 1080)        |
-
-
 
