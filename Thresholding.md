@@ -34,3 +34,4 @@ plt.title("Global Threshold (T=127)")
 plt.axis("off")
 plt.show()
 ```
+![image](https://github.com/user-attachments/assets/ce9a2b10-b25a-4ec5-a296-6bad76871b86)
