@@ -163,7 +163,66 @@ where L = number of levels (256 for 8-bit images).
 Darker, overpopulated intensities stretch apart; sparse intensities compress to fill gaps.
 
 
+## 📈 Effect on the Histogram
 
+**Before:** Bumpy and concentrated → low contrast  
+**After:** Flatter, more even distribution → high contrast  
+
+> **Note:** Perfect flatness is impossible with discrete bins, but the result is much more balanced.
+
+---
+
+## 🖼️ Visual Example
+
+Suppose an image has this simplified histogram:
+
+| Intensity | Count |
+|-----------|-------|
+| 0         | 3000  |
+| 1         | 3000  |
+| 2         | 1000  |
+| 3–255     | 0     |
+
+After equalization:
+
+- **Original 0** → New 0  
+- **Original 1** → New 128  
+- **Original 2** → New 255  
+
+Now details span the entire tonal range.
+
+---
+
+## 🛠️ When to Use It
+
+- Low-contrast images with pixels stuck in a narrow range  
+- Night-vision or foggy scenes  
+- Medical, satellite or surveillance imagery  
+
+---
+
+## ⚠️ Limitations
+
+- May over-enhance noise in well-exposed areas  
+- Global method: ignores local contrast variations  
+
+> **Tip:** For local contrast control, use **CLAHE** (Contrast Limited Adaptive Histogram Equalization).
+
+---
+
+## 📊 Visualizing Histograms Side-by-Side
+
+```python
+plt.figure(figsize=(12, 4))
+plt.hist(img_gray.ravel(), 256, [0, 256], alpha=0.5, label='Original')
+plt.hist(img_eq.ravel(),   256, [0, 256], alpha=0.5, label='Equalized')
+plt.title("Histogram Comparison")
+plt.xlabel("Pixel Value")
+plt.ylabel("Frequency")
+plt.legend()
+plt.grid(True)
+plt.show()
+```
 
 
 
