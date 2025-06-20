@@ -7,7 +7,7 @@ Welcome to Module 1, where we lay the foundations of Computer Vision. In this mo
 ## Topics
 
 1. [What is Computer Vision?](https://github.com/iffatAGheyas/computer-vision-handbook/wiki/computer-vision)
-2. [Applications in Industry and Research](https://github.com/iffatAGheyas/computer-vision-handbook/wiki/Computer-Vision)  
+2. [Applications in Industry and Research](https://github.com/iffatAGheyas/computer-vision-handbook/wiki/Applications-in-Industry-and-Research)  
 3. [Image Formation Basics](wiki/Module-1-Introduction-to-Computer-Vision#image-formation-basics)  
 4. [Cameras, Sensors and Pixels](wiki/Module-1-Introduction-to-Computer-Vision#cameras-sensors-and-pixels)  
 
