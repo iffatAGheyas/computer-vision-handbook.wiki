@@ -1,6 +1,6 @@
 # 🌐 Applications of Computer Vision in Industry and Research
 
-Computer Vision isn’t just academic—it’s everywhere, powering tools you use daily and transforming industries. Here’s a look at how it’s used in the real world. :contentReference[oaicite:0]{index=0}
+Computer Vision isn’t just academic—it’s everywhere, powering tools you use daily and transforming industries. Here’s a look at how it’s used in the real world.
 
 ---
 
@@ -8,7 +8,7 @@ Computer Vision isn’t just academic—it’s everywhere, powering tools you us
 - **Tumour detection** in MRI or CT scans  
 - **Diabetic retinopathy screening** from eye images  
 - **Skin lesion classification** (melanoma vs benign)  
-- *Example:* Google’s DeepMind for eye-disease detection  
+- *Example:* Deep learning for eye-disease detection  
 
 ## 2. Autonomous Vehicles
 - **Lane detection**, pedestrian detection and traffic-sign recognition  
@@ -30,27 +30,27 @@ Computer Vision isn’t just academic—it’s everywhere, powering tools you us
 - **Facial recognition**  
 - **Intrusion detection**  
 - **Licence-plate recognition**  
-- *Example:* City-wide surveillance networks with AI monitoring  
+- *Example:* City-wide AI-powered surveillance networks  
 
 ## 6. Consumer Technology
 - **Face unlock** on smartphones  
-- **Filters and AR effects** on Instagram/Snapchat  
+- **Filters and AR effects** on Instagram and Snapchat  
 - **Photo enhancement** and scene recognition in smartphone cameras  
 
 ## 7. Scientific Research
-- **Astronomy:** Galaxy classification from telescope images  
-- **Biology:** Cell counting and tracking in microscopy  
-- **Environmental monitoring:** Deforestation and wildlife tracking using drones  
+- **Astronomy:** galaxy classification from telescope images  
+- **Biology:** cell counting and tracking in microscopy  
+- **Environmental monitoring:** deforestation and wildlife tracking using drones  
 
 ---
 
 ## 🌍 Summary Table
 
-| Industry       | Use-Case Example                           |
-| -------------- | ------------------------------------------ |
-| Healthcare     | Tumour detection in X-rays                 |
-| Automotive     | Pedestrian and lane detection              |
-| Retail         | Shelf monitoring and automated checkout    |
-| Surveillance   | Facial and licence-plate recognition       |
-| Consumer Tech  | AR filters and face unlock                 |
-| Science        | Microscopy and satellite image analysis    |
+| Industry       | Use-Case Example                         |
+| -------------- | ---------------------------------------- |
+| Healthcare     | Tumour detection in medical scans        |
+| Automotive     | Pedestrian and lane detection            |
+| Retail         | Shelf monitoring and automated checkout  |
+| Surveillance   | Facial and licence-plate recognition     |
+| Consumer Tech  | AR filters and face unlock               |
+| Science        | Microscopy and satellite image analysis  |
