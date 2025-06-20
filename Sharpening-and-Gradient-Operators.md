@@ -72,7 +72,7 @@ Gradient operators detect directional intensity changes and are often used befor
 | **Laplacian** | 2nd derivative    | All-direction edges   |
 
 
-![image](https://github.com/user-attachments/assets/d2a4b295-f66b-4c73-a071-d52887492e49)
+### Laplacian Example in Code
 ```python
 import cv2
 import matplotlib.pyplot as plt
@@ -91,5 +91,22 @@ plt.title("Laplacian (2nd Derivative)")
 plt.axis("off")
 plt.show()
 ```
+![image](https://github.com/user-attachments/assets/c350ca53-215f-4180-b235-cbc0b618ffb3)
 
+## 🔍 Sharpening vs Gradient Operators
+
+| Technique             | Purpose                             | Output                      |
+|-----------------------|-------------------------------------|-----------------------------|
+| **Sharpening**        | Enhance detail and contrast         | Crisper, more defined image |
+| **Sobel / Laplacian** | Detect edges or texture transitions | Edge maps                   |
+
+---
+
+## ✅ Summary
+
+| Tool             | Function                     | Code               |
+|------------------|------------------------------|--------------------|
+| **Sharpening**       | Highlight detail             | `cv2.filter2D()`   |
+| **Sobel Operator**   | First derivative (edges)     | `cv2.Sobel()`      |
+| **Laplacian**        | Second derivative (edges)    | `cv2.Laplacian()`  |
 
