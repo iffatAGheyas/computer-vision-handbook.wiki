@@ -61,7 +61,9 @@ plt.imshow(cv2.cvtColor(img, cv2.COLOR_BGR2RGB))
 plt.axis("off")
 plt.show()
 ```
-![image](https://github.com/user-attachments/assets/d714d653-1825-482f-9260-56cd0dff761b)
+
+![image](https://github.com/user-attachments/assets/690e74ab-008e-463b-881a-3828732a3138)
+
 
 # 🖼️ Superpixel Output Explanation
 
@@ -90,15 +92,4 @@ Wherever `mask == 255`, we draw a red boundary, highlighting the borders between
   Controls the trade-off between colour similarity (group pixels by hue/intensity) and spatial proximity (keep them compact). A larger `ruler` value pulls regions into tighter, more regular shapes; a smaller value sticks closely to colour variations.
 
 ---
-
-## Why It’s Useful
-
-**Computational Efficiency**  
-Downsamples the image into a few hundred regions rather than millions of pixels.
-
-**Edge Preservation**  
-Superpixel boundaries tend to align with real object edges, making subsequent segmentation or feature-extraction steps more accurate.
-
-**Mid-Level Representation**  
-Acts as a bridge between raw pixels and high-level concepts (objects, textures), simplifying many vision tasks.  
 
