@@ -21,4 +21,5 @@ This process yields a 2D matrix of brightness values.
 A **grayscale image** records only light intensity—no colour. Each pixel value ranges from **0** (black) to **255** (white), with intermediate values representing shades of grey.
 
 **Example (3×3 grayscale image matrix):**
+
 ![image](https://github.com/user-attachments/assets/5a8a4bf9-f539-4a0c-848e-99d616dbecd4)
