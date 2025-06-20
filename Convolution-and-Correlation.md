@@ -84,6 +84,7 @@ plt.show()
 | **filter2D**     | OpenCV function that performs correlation |
 
 
+
 # 🔄 Correlation in Image Processing
 
 
@@ -111,9 +112,7 @@ Imagine sliding a stencil over an image and checking how well it “matches” e
 
 Given an image **I** and a kernel **K**, for each pixel _(x, y)_ we compute:
 
-```text
-G(x, y) = Σ_{i,j} I(x + i, y + j) ⋅ K(i, j)
-```
+![image](https://github.com/user-attachments/assets/41bee9cf-3778-4abb-827c-9be832d6ccc6)
 
 **Steps to Perform Correlation**
 
