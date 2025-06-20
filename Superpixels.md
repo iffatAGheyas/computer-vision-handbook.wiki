@@ -131,7 +131,7 @@ For *iter* = 1 … MaxIter:
 
 2. **Compute distance metric**  
    For each candidate pixel *p* with colour (l, a, b) and spatial coords (x, y):
-   ```text
+```text
    D = √(d_c² + (m/S)² ⋅ d_s²)
    where
      d_c  = √[(l − lᵢ)² + (a − aᵢ)² + (b − bᵢ)²]   (colour distance)
