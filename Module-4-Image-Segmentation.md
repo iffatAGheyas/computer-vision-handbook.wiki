@@ -6,7 +6,7 @@ In Module 4, we explore how to partition an image into meaningful regions or obj
 
 ## 📑 Contents
 
-1. [Thresholding: Global, Adaptive, Otsu](#thresholding-global-adaptive-otsu)  
+1. [Thresholding: Global, Adaptive, Otsu](https://github.com/iffatAGheyas/computer-vision-handbook/wiki/Thresholding)  
 2. [Region Growing & Watershed](#region-growing--watershed)  
 3. [Contours & Connected Components](#contours--connected-components)  
 4. [Superpixels](#superpixels)  
