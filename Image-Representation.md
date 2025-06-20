@@ -1,4 +1,4 @@
-# 🖼️ Image Representation: Grayscale, RGB, etc. :contentReference[oaicite:0]{index=0}
+# 🖼️ Image Representation: Grayscale, RGB, etc. 
 
 When we talk about **image representation**, we mean how an image is stored inside a computer—in terms of data structures, colour channels and pixel values. This representation directly affects how we process, analyse and enhance the image later.
 
