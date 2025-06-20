@@ -1,4 +1,4 @@
-# 🎥 Cameras, Sensors & Pixels :contentReference[oaicite:0]{index=0}
+# 🎥 Cameras, Sensors & Pixels 
 
 Understanding how cameras capture light and convert it into digital data is crucial for Computer Vision. This page breaks down the camera’s components, sensor operation, pixels, and image resolution.
 
