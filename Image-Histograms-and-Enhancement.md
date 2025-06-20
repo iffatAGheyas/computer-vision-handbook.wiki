@@ -224,5 +224,6 @@ plt.grid(True)
 plt.show()
 ```
 
+![image](https://github.com/user-attachments/assets/9ac58d70-1e9c-4917-af31-80c03bbb831d)
 
 
