@@ -20,18 +20,16 @@ A **grayscale image** is represented as a 2D matrix of light intensity values:
 ```
 💡 Use case: Faster processing when colour information isn’t required (e.g. edge detection).
 
-2. 🌈 RGB Images (Colour Images)
+### 2. 🌈 RGB Images (Colour Images)
+
 A colour image in the RGB model uses three channels:
 
-R = Red
-
-G = Green
-
-B = Blue
+- **R** = Red  
+- **G** = Green  
+- **B** = Blue  
 
 Each pixel is represented by three values (one per channel) and stored as a 3D array:
 
-css
-Copy
-Edit
+```text
 Height × Width × 3
+```
