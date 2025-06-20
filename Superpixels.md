@@ -61,3 +61,4 @@ plt.axis("off")
 plt.show()
 ```
 
+![image](https://github.com/user-attachments/assets/d0899045-847a-4057-b682-c599cb9cccbf)
