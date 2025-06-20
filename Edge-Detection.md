@@ -113,3 +113,22 @@ plt.show()
 
 * threshold2: upper bound → strong edges
 
+![image](https://github.com/user-attachments/assets/6d92ade1-50cb-4fe7-a77a-6a2b32ca9c21)
+
+## 🔍 Sobel vs Canny — What’s the Difference?
+
+| Feature       | Sobel                         | Canny                             |
+|---------------|-------------------------------|-----------------------------------|
+| **Type**         | Gradient-based                | Multi-stage edge detection        |
+| **Output**       | Thick, blurry edges           | Thin, clean edges                 |
+| **Parameters**   | Kernel size                   | Gaussian size + two thresholds    |
+| **Use Case**     | Quick, simple edge detection  | High-quality contours or object edges |
+
+---
+
+## ✅ Summary
+
+| Technique | Key Feature                           | Code            |
+|-----------|---------------------------------------|-----------------|
+| **Sobel**   | Detects vertical/horizontal gradients | `cv2.Sobel()`   |
+| **Canny**   | Smart edges with thresholding        | `cv2.Canny()`   |
