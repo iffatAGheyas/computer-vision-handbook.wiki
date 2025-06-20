@@ -58,3 +58,22 @@ img_rgb  = cv2.imread("bird.jpg", cv2.IMREAD_COLOR)
 
 print(img_gray.shape)  # e.g. (300, 400)
 print(img_rgb.shape)   # e.g. (300, 400, 3)
+## 3. 🧰 Other Formats (Preview Only)
+
+Covered in the next topic on colour spaces.
+
+| Format   | Description                           | Use Case                   |
+| -------- | ------------------------------------- | -------------------------- |
+| **HSV**   | Hue, Saturation, Value                 | Colour filtering, tracking |
+| **YCrCb** | Luma (Y) and chroma (Cr, Cb) channels   | Video compression          |
+| **Lab**   | Lightness and opponent-colour axes      | Colour difference metrics  |
+
+---
+
+## 🔄 Summary
+
+| Image Type    | Dimensions    | Values      | Common Use                    |
+| ------------- | ------------- | ----------- | ----------------------------- |
+| **Grayscale** | H × W         | 0–255       | Simpler, faster processing    |
+| **RGB**       | H × W × 3     | 3 channels  | Full-colour analysis          |
+| **HSV/YCrCb** | H × W × 3     | Converted   | Colour filtering, compression |
