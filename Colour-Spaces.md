@@ -122,7 +122,7 @@ plt.show()
 ```
 ![image](https://github.com/user-attachments/assets/86f681be-a43b-4154-8cba-88beb44e3a1d)
 
-✅ **Summary Table**
+### ✅ **Summary Table**
 
 | Colour Space | Description             | Use Case                       |
 |--------------|-------------------------|--------------------------------|
