@@ -9,6 +9,12 @@ Harris measures how much the image intensities change when a small window moves 
 For each pixel, compute over a neighbourhood:
 ![image](https://github.com/user-attachments/assets/59511b6e-1fee-4062-9f36-2d34effe0d8c)
 
+### Corner Response Function
+
+Rather than computing eigenvalues, Harris uses:
+
+![image](https://github.com/user-attachments/assets/ecd6bb5a-4d13-44b6-af61-aa8851e32a45)
+
 ### 🐍 Code Example: Harris Corner Detection
 
 ```python
