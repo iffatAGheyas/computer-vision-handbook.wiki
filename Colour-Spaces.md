@@ -56,3 +56,28 @@ Widely used in video and image compression (JPEG, MPEG).
 | **Cb**      | Blue-difference chroma      |
 
 **Advantage:** Brightness can be processed separately, improving compression and lighting control.  
+
+# 🧪 Python Code: RGB → HSV and YCrCb Conversions :contentReference[oaicite:0]{index=0}
+
+```python
+import cv2
+
+# Read image in colour
+img = cv2.imread("bird.jpg")
+
+# Convert to HSV
+img_hsv = cv2.cvtColor(img, cv2.COLOR_BGR2HSV)
+
+# Convert to YCrCb
+img_ycrcb = cv2.cvtColor(img, cv2.COLOR_BGR2YCrCb)
+
+# Check shape and types
+print("Original (BGR):", img.shape)
+print("HSV:", img_hsv.shape)
+print("YCrCb:", img_ycrcb.shape)
+```
+### Output:
+Original (BGR): (144, 349, 3)
+HSV: (144, 349, 3)
+YCrCb: (144, 349, 3)
+
