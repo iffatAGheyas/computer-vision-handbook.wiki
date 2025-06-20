@@ -1,4 +1,4 @@
-# 🎨 Colour Spaces: RGB, HSV, YCrCb :contentReference[oaicite:0]{index=0}
+# 🎨 Colour Spaces: RGB, HSV, YCrCb 
 
 Colour spaces define how colours are encoded and interpreted in digital images. Choosing the right space can simplify tasks like segmentation, tracking and compression.
 
@@ -23,4 +23,23 @@ A *colour space* is a particular organisation of colours, allowing us to represe
 **Example pixel:**
 ```text
 [R, G, B] = [120, 60, 200]
+```
+#### 🌈 HSV (Hue, Saturation, Value)
+
+Closer to how humans perceive colour.  
+Very useful for colour-based filtering (e.g. detecting red objects).
+
+**Components**
+
+| Component         | Description                                         |
+| ----------------- | --------------------------------------------------- |
+| **Hue (H)**         | Colour type (0–179 in OpenCV, e.g. red, blue)        |
+| **Saturation (S)**  | Intensity/purity of colour (0–255)                  |
+| **Value (V)**       | Brightness (0–255)                                   |
+
+**Example:**
+
+```text
+Pure red:  [H=0, S=255, V=255]  
+Light red: [H=0, S=100, V=255]  
 ```
