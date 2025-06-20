@@ -33,3 +33,11 @@ Each pixel is represented by three values (one per channel) and stored as a 3D a
 ```text
 Height × Width × 3
 ```
+**Example (single pixel):**
+
+```text
+R: 120  
+G:  60  
+B:  30  
+```
+→ This produces a brown-orange colour.
