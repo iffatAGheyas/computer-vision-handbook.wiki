@@ -1,6 +1,6 @@
 # 📘 What is Computer Vision?
 
-Computer Vision is a field of computer science and artificial intelligence that teaches machines to “see” and understand the visual world—much like humans do with their eyes and brains. Whereas humans rely on biological eyes and neural processes, computers use cameras and sophisticated algorithms or models to interpret images and videos. :contentReference[oaicite:0]{index=0}
+Computer Vision is a field of Computer Science and Artificial Intelligence that teaches machines to “see” and understand the visual world—much like humans do with their eyes and brains. Whereas humans rely on biological eyes and neural processes, computers use cameras and sophisticated algorithms or models to interpret images and videos.
 
 ---
 
@@ -29,3 +29,19 @@ Computer Vision aims to replicate these everyday tasks in software.
 
 - **Video Analysis**  
   “Is the person walking or running?”
+
+---
+
+## 🔄 How It Works (Overview)
+
+1. **Input**  
+   An image or a video frame
+
+2. **Processing**  
+   The system uses algorithms to extract features (e.g. edges, shapes)
+
+3. **Understanding**  
+   The model classifies, detects or tracks based on those features
+
+4. **Output**  
+   A decision (e.g. “face detected”) or an action (e.g. unlock phone)
