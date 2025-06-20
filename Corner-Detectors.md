@@ -95,4 +95,23 @@ plt.title("Shi–Tomasi Corner Detection")
 plt.axis("off")
 plt.show()
 ```
+![image](https://github.com/user-attachments/assets/7f182863-3e92-434d-8559-f6ea848c445b)
+
+## 🔄 Harris vs Shi–Tomasi
+
+| Feature           | Harris                                           | Shi–Tomasi                         |
+|-------------------|--------------------------------------------------|------------------------------------|
+| **Response**      | \(R = \det(M) - k\,\bigl(\mathrm{trace}(M)\bigr)^2\) | \(\min(\lambda_1, \lambda_2)\)     |
+| **Parameter**     | \(k\) (tuned manually)                           | quality level only                 |
+| **Accuracy**      | Good, but sensitive to \(k\)                     | More stable & accurate             |
+| **OpenCV Function** | `cv2.cornerHarris()`                           | `cv2.goodFeaturesToTrack()`        |
+
+---
+
+✅ **Summary**
+
+| Method        | Best For                               |
+|---------------|----------------------------------------|
+| **Harris**       | Fast, classic corner detection         |
+| **Shi–Tomasi**   | Robust feature tracking & matching     |
 
