@@ -7,6 +7,6 @@ Welcome to Module 2, where we delve into how images are represented, stored and 
 ## 📑 Contents
 
 1. [Image Representation: Grayscale, RGB, etc.](https://github.com/iffatAGheyas/computer-vision-handbook/wiki/Image-Representation)  
-2. [Colour Spaces (RGB, HSV, YCrCb)](#colour-spaces-rgb-hsv-ycrcb)  
+2. [Colour Spaces (RGB, HSV, YCrCb)](Colour Spaces)  
 3. [Sampling and Quantisation](#sampling-and-quantisation)  
 4. [Image Histograms and Enhancement](#image-histograms-and-enhancement) 
