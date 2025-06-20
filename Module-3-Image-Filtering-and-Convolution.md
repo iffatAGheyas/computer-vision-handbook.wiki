@@ -6,8 +6,8 @@ In Module 3, we dive into the core operations that let us enhance, smooth and de
 
 ## 📑 Contents
 
-1. [Convolution and Correlation](#convolution-and-correlation)  
-2. [Smoothing Filters (Gaussian, Box)](#smoothing-filters-gaussian-box)  
+1. [Convolution and Correlation](https://github.com/iffatAGheyas/computer-vision-handbook/wiki/Convolution-and-Correlation)  
+2. [Smoothing Filters](Gaussian, Box)](#smoothing-filters-gaussian-box)  
 3. [Edge Detection (Sobel, Canny)](#edge-detection-sobel-canny)  
 4. [Sharpening and Gradient Operators](#sharpening-and-gradient-operators)  
 
