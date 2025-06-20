@@ -48,7 +48,7 @@ plt.show()
 ```
 ![image](https://github.com/user-attachments/assets/e2fd805f-92bc-482b-9431-c23ab7ed149c)
 
-# 🌟 Gaussian Filter: Concept & Implementation :contentReference[oaicite:0]{index=0}
+# 🌟 Gaussian Filter: Concept & Implementation 
 
 Gaussian filtering applies a bell-shaped weighted average to each pixel and its neighbours, yielding a natural, soft blur that preserves edges better than a uniform (box) filter.
 
