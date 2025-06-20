@@ -6,7 +6,7 @@ In this module, we explore how to identify and describe distinctive points in im
 
 ## 📑 Contents
 
-1. [Corner Detectors (Harris, Shi–Tomasi)](#corner-detectors-harris-shi-tomasi)  
+1. [Corner Detectors (Harris, Shi–Tomasi)](https://github.com/iffatAGheyas/computer-vision-handbook/wiki/Corner-Detectors)  
 2. [Keypoints and Descriptors (SIFT, SURF, ORB)](#keypoints-and-descriptors-sift-surf-orb)  
 3. [Feature Matching (Brute-Force, FLANN)](#feature-matching-brute-force-flann)  
 4. [Homographies & Transformations](#homographies--transformations)  
