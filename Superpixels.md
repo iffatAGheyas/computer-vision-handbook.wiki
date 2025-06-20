@@ -75,7 +75,8 @@ After running the SLIC superpixel code, you’ll see your original image overlai
    ```python
    mask = slic.getLabelContourMask()
    img[mask == 255] = (0, 0, 255)
-```
+  ```
+
 Wherever `mask == 255`, we draw a red boundary, highlighting the borders between adjacent superpixels.
 
 ### Parameters at Work
