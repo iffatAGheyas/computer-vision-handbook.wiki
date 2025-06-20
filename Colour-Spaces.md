@@ -82,4 +82,42 @@ Original (BGR): (144, 349, 3)
 HSV: (144, 349, 3)
 YCrCb: (144, 349, 3)
 ```
+All conversions keep the same dimensions and three channels.
+
+### 🔍 Visualization Tip
+To see how the colour-space conversions affect the image, plot all three side-by-side using Matplotlib:
+
+```python
+import cv2
+import matplotlib.pyplot as plt
+
+# Read the image
+img = cv2.imread("bird.jpg")
+img_hsv = cv2.cvtColor(img, cv2.COLOR_BGR2HSV)
+img_ycrcb = cv2.cvtColor(img, cv2.COLOR_BGR2YCrCb)
+
+# Convert BGR → RGB for correct display in Matplotlib
+img_rgb = cv2.cvtColor(img, cv2.COLOR_BGR2RGB)
+
+# Plot
+plt.figure(figsize=(15, 5))
+
+plt.subplot(1, 3, 1)
+plt.imshow(img_rgb)
+plt.title("Original (RGB)")
+plt.axis("off")
+
+plt.subplot(1, 3, 2)
+plt.imshow(img_hsv)
+plt.title("HSV")
+plt.axis("off")
+
+plt.subplot(1, 3, 3)
+plt.imshow(img_ycrcb)
+plt.title("YCrCb")
+plt.axis("off")
+
+plt.tight_layout()
+plt.show()
+```
 
