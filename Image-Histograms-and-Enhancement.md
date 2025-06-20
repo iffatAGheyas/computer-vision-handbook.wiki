@@ -45,7 +45,7 @@ plt.show()
 ### Example Histogram Plot
 ![image](https://github.com/user-attachments/assets/f25c20f7-d26b-4f75-8858-454b3be0a269)
 
-# 🧳 Histogram Enhancement Techniques :contentReference[oaicite:0]{index=0}
+# 🧳 Histogram Enhancement Techniques 
 
 Histogram-based methods adjust the distribution of pixel intensities to improve image contrast. This section covers **Contrast Stretching (Normalization)**—a simple yet effective global enhancement technique.
 
