@@ -83,3 +83,33 @@ I' = (I − Iₘᵢₙ) / (Iₘₐₓ − Iₘᵢₙ) × (newₘₐₓ − new�
 # For 8-bit images (newₘᵢₙ = 0, newₘₐₓ = 255):
 I' = (I − Iₘᵢₙ) / (Iₘₐₓ − Iₘᵢₙ) × 255
 ```
+
+#### Analogy: Rubber Band Stretch
+
+Imagine dots drawn on a rubber band, all clustered near the middle. Stretching the band spreads the dots across its entire length—just like stretching pixel values to cover **[0–255]**.
+
+---
+
+#### Effect on Histogram
+
+- **Before:** Histogram is narrow and centred → low contrast  
+- **After:** Histogram spans full **[0–255]** → high contrast  
+
+---
+
+#### When & Why to Use It
+
+- Enhancing underexposed or foggy images  
+- Preprocessing for tasks like edge detection or thresholding  
+- Making hidden details more visible  
+
+---
+
+#### Limitations
+
+- Global operation—does not preserve local contrast  
+- Sensitive to outliers—one extreme pixel can skew the stretch  
+
+---
+
+> **Tip:** For uneven lighting or to limit over-amplification, consider **CLAHE** (Contrast Limited Adaptive Histogram Equalization).  
