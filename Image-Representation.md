@@ -41,3 +41,20 @@ G:  60
 B:  30  
 ```
 → This produces a brown-orange colour.
+
+#### 🖥️ Visual Layout
+
+Conceptually, an RGB image is like stacking three grayscale images (one per channel) on top of each other.
+
+#### 🐍 NumPy / OpenCV Shape
+
+In Python/OpenCV, you can inspect the shape of loaded images:
+
+```python
+import cv2
+
+img_gray = cv2.imread("bird.jpg", cv2.IMREAD_GRAYSCALE)
+img_rgb  = cv2.imread("bird.jpg", cv2.IMREAD_COLOR)
+
+print(img_gray.shape)  # e.g. (300, 400)
+print(img_rgb.shape)   # e.g. (300, 400, 3)
