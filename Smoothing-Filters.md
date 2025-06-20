@@ -94,3 +94,21 @@ plt.tight_layout()
 plt.show()
 ```
 ![image](https://github.com/user-attachments/assets/1fcab992-eee6-42f6-83f9-c45441df2367)
+
+## 🔍 Box vs Gaussian — What’s the Difference?
+
+| Filter            | How It Works                      | Effect                          |
+| ----------------- | --------------------------------- | ------------------------------- |
+| **Box filter**    | Equal weight to all neighbours    | Simple blur, can smear edges    |
+| **Gaussian filter** | Weighted by distance (bell-curve) | Smooth blur, edge-preserving     |
+
+---
+
+✅ **Summary**
+
+| Function             | Description           |
+| -------------------- | --------------------- |
+| `cv2.blur()`         | Box filter            |
+| `cv2.GaussianBlur()` | Gaussian filter       |
+| `(k, k)`             | Kernel size           |
+| `sigmaX`             | Gaussian spread (σ)   |
