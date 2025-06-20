@@ -82,3 +82,43 @@ plt.show()
 | **Correlation**  | Slide kernel as-is over the image         |
 | **Convolution**  | Slide a flipped kernel over the image     |
 | **filter2D**     | OpenCV function that performs correlation |
+
+
+# 🔄 Correlation in Image Processing
+
+
+---
+
+## 🧠 What is Correlation?
+
+In image processing, **correlation** measures similarity between a small filter (kernel) and a region of the image.  
+Imagine sliding a stencil over an image and checking how well it “matches” each patch.
+
+---
+
+## 🔍 Correlation vs. Convolution — What’s the Difference?
+
+| Operation      | Flip the Kernel?      | Used in Deep Learning?       | Intuition                      |
+| -------------- | --------------------- | ---------------------------- | ------------------------------ |
+| **Convolution**   | ✅ Yes (both axes)     | ✅ Yes                       | Emphasises pattern matching    |
+| **Correlation**   | ❌ No                  | ✅ Used in OpenCV & NumPy    | Measures similarity directly   |
+
+> 📌 In OpenCV, `filter2D()` actually performs **correlation**, even though it’s named like convolution.
+
+---
+
+## 🧮 How Correlation Works
+
+Given an image **I** and a kernel **K**, for each pixel _(x, y)_ we compute:
+
+```text
+G(x, y) = Σ_{i,j} I(x + i, y + j) ⋅ K(i, j)
+```
+
+**Steps to Perform Correlation**
+
+1. Slide the kernel over the image  
+2. Multiply corresponding elements  
+3. Sum the result → place in the output image  
+
+*Note: No flipping of the kernel is done here.*
