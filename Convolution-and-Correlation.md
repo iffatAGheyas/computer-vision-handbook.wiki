@@ -1,4 +1,4 @@
-# What Are Convolution and Correlation? :contentReference[oaicite:0]{index=0}
+# What Are Convolution and Correlation? 
 
 Convolution and correlation are core image-processing operations. Both involve sliding a small matrix—called a **kernel** or **filter**—over an image and computing a weighted sum at each position. These techniques power blurring, edge detection, sharpening and more.
 
@@ -70,3 +70,12 @@ plt.axis("off")
 plt.tight_layout()
 plt.show()
 ```
+
+🔄 **Summary**
+
+| Term          | Description                                |
+|---------------|--------------------------------------------|
+| **Kernel**       | Small matrix used for filtering           |
+| **Correlation**  | Slide kernel as-is over the image         |
+| **Convolution**  | Slide a flipped kernel over the image     |
+| **filter2D**     | OpenCV function that performs correlation |
