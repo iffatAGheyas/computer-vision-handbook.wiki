@@ -13,24 +13,3 @@ In Module 4, we explore how to partition an image into meaningful regions or obj
 
 ---
 
-### Thresholding: Global, Adaptive, Otsu
-
-*(Detailed methods for turning grayscale images into binary masks.)*
-
----
-
-### Region Growing & Watershed
-
-*(Techniques that expand regions from seed points and split images based on topography.)*
-
----
-
-### Contours & Connected Components
-
-*(How to extract and analyse object boundaries and label distinct blobs.)*
-
----
-
-### Superpixels
-
-*(Oversegmentation approaches that group pixels into perceptually meaningful atomic regions.)*
