@@ -135,3 +135,14 @@ For *iter* = 1 … MaxIter:
      d_s  = √[(x − xᵢ)² + (y − yᵢ)²]               (spatial distance)
      m    = compactness parameter (weight of spatial term)
 ```
+### Assign to Nearest Centre
+
+- If \(D(p, C_i)\) is smaller than any previously recorded distance for pixel \(p\), label \(p\) as belonging to cluster \(i\).
+
+---
+
+### 3. Update Cluster Centres
+
+After all pixels are assigned:
+
+- Recompute each centre’s colour and position by taking the mean of the colour and spatial coordinates of all pixels assigned to that cluster.
