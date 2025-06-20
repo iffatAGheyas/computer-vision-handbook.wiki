@@ -74,3 +74,42 @@ plt.show()
 ```
 ![image](https://github.com/user-attachments/assets/2a6cb5e7-eeaf-4dd6-aec2-8a2a5b0e2a2e)
 
+## 2. Canny Edge Detection — Advanced, Smart Detector
+
+### What It Does
+
+- Combines gradient calculation, non-maximum suppression, double-thresholding and edge tracking  
+- Produces thin, clean edges with minimal noise  
+
+### How It Works (Simplified)
+
+1. Smooth the image with a Gaussian filter  
+2. Compute gradient magnitude and direction  
+3. Suppress non-maximum pixels (keep only thin edges)  
+4. Threshold to classify strong vs weak edges  
+5. Track edges by hysteresis to link weak edges to strong ones  
+
+### 🐍 Python Example (OpenCV)
+```python
+import cv2
+import matplotlib.pyplot as plt
+
+# Load image in grayscale
+img = cv2.imread("bird.jpg", cv2.IMREAD_GRAYSCALE)
+# Blur for noise reduction
+blur = cv2.GaussianBlur(img, (5, 5), sigmaX=1)
+
+# Perform Canny edge detection
+edges = cv2.Canny(blur, threshold1=50, threshold2=150)
+
+# Display result without axes
+plt.figure(figsize=(6, 4))
+plt.imshow(edges, cmap="gray")
+plt.title("Canny Edges")
+plt.axis("off")
+plt.show()
+```
+* threshold1: lower bound → potential edges
+
+* threshold2: upper bound → strong edges
+
