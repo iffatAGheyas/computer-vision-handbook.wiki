@@ -38,5 +38,6 @@ Each channel is itself a grayscale matrix (values 0–255). Stacking these three
 Red:   120  
 Green:  80  
 Blue:   20  
+...text
 
 
