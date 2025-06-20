@@ -47,3 +47,50 @@ plt.show()
 
 ```
 ![image](https://github.com/user-attachments/assets/e2fd805f-92bc-482b-9431-c23ab7ed149c)
+
+# 🌟 Gaussian Filter: Concept & Implementation :contentReference[oaicite:0]{index=0}
+
+Gaussian filtering applies a bell-shaped weighted average to each pixel and its neighbours, yielding a natural, soft blur that preserves edges better than a uniform (box) filter.
+
+---
+
+## 📐 Gaussian Kernel (3×3, σ=1)
+
+```text
+K ≈ 1/16 × [ 1  2  1
+             2  4  2
+             1  2  1 ]
+```
+- **Centre weight**: 4  
+- **Sum**: 16 → normalises to 1  
+
+### 🐍 Python Example (OpenCV)
+```python
+import cv2
+import numpy as np
+import matplotlib.pyplot as plt
+
+# Load and convert image to RGB
+img = cv2.imread("bird.jpg")
+img_rgb = cv2.cvtColor(img, cv2.COLOR_BGR2RGB)
+
+# Apply Gaussian blur (5×5 kernel, σX=1)
+blur_gauss = cv2.GaussianBlur(img_rgb, (5, 5), sigmaX=1)
+
+# Display without axes
+plt.figure(figsize=(10, 4))
+
+plt.subplot(1, 2, 1)
+plt.imshow(img_rgb)
+plt.title("Original")
+plt.axis("off")
+
+plt.subplot(1, 2, 2)
+plt.imshow(blur_gauss)
+plt.title("Gaussian Filter (5×5, σ=1)")
+plt.axis("off")
+
+plt.tight_layout()
+plt.show()
+```
+![image](https://github.com/user-attachments/assets/1fcab992-eee6-42f6-83f9-c45441df2367)
