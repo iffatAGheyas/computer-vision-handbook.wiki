@@ -113,3 +113,46 @@ Imagine dots drawn on a rubber band, all clustered near the middle. Stretching t
 ---
 
 > **Tip:** For uneven lighting or to limit over-amplification, consider **CLAHE** (Contrast Limited Adaptive Histogram Equalization).  
+
+# B. Histogram Equalization :contentReference[oaicite:0]{index=0}
+
+Histogram Equalization is a **nonlinear** contrast‐enhancement technique that redistributes pixel intensities to produce a more uniform histogram, revealing detail in dark or washed‐out images.
+
+---
+
+## ⚙️ Code Example
+
+```python
+# Equalize histogram
+img_eq = cv2.equalizeHist(img_gray)
+
+# Compare with original
+plt.figure(figsize=(12, 4))
+plt.subplot(1, 2, 1)
+plt.imshow(img_gray, cmap='gray')
+plt.title("Original")
+
+plt.subplot(1, 2, 2)
+plt.imshow(img_eq, cmap='gray')
+plt.title("Histogram Equalized")
+plt.show()
+```
+#### 🎯 Problem It Solves
+
+Low-contrast images often have pixel values cramped into a narrow band (e.g. 0–80 out of 255), making details hard to discern. Histogram Equalization redistributes these overrepresented intensities across the full **[0–255]** range.
+
+---
+
+#### 🔍 How It Works
+
+- **Histogram** `h(i)`  
+  Count of pixels with intensity `i`
+
+- **Normalized histogram** `p(i) = h(i) / N`  
+  Probability of intensity `i` over all `N` pixels
+
+- **Cumulative Distribution Function (CDF)**  
+  ```text
+  CDF(i) = Σ_{j=0}^i p(j)
+```
+
