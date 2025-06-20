@@ -71,6 +71,9 @@ plt.tight_layout()
 plt.show()
 ```
 
+![image](https://github.com/user-attachments/assets/1063c805-6a67-4c01-a77a-fae135ddf8dc)
+
+
 🔄 **Summary**
 
 | Term          | Description                                |
