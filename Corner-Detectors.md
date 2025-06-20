@@ -46,3 +46,53 @@ plt.show()
 ## 2. Shi–Tomasi Corner Detector
 ### Insight
 Shi & Tomasi propose using the minimum eigenvalue of 𝑀 directly:
+![image](https://github.com/user-attachments/assets/7d58a44e-b97b-4e73-a21f-23ab12b34f12)
+
+Keep pixels where:
+![image](https://github.com/user-attachments/assets/eb580eef-1002-4cff-85d9-dabda61fad99)
+
+- **Both large** → corner  
+- **One large** → edge  
+- **Both small** → flat region  
+
+---
+
+#### Intuitive Analogy: Inflated Ellipse
+
+- **Flat region:** tiny ellipse (both axes small)  
+- **Edge:** elongated ellipse (one axis long)  
+- **Corner:** round, large ellipse (both axes large)  
+
+Shi–Tomasi selects points where the **shorter axis** is long enough.  
+
+### 🐍 Code Example: Shi–Tomasi (GoodFeaturesToTrack)
+
+```python
+import cv2
+import numpy as np
+import matplotlib.pyplot as plt
+
+# Load and convert to grayscale
+img      = cv2.imread("bird.jpg")
+gray     = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
+
+# Detect corners
+corners = cv2.goodFeaturesToTrack(gray,
+                                  maxCorners=100,
+                                  qualityLevel=0.01,
+                                  minDistance=10)
+corners = corners.astype(int)
+
+# Draw corners in green
+img_shi = img.copy()
+for x, y in corners.reshape(-1, 2):
+    cv2.circle(img_shi, (x, y), 3, (0, 255, 0), -1)
+
+# Display result
+plt.figure(figsize=(6, 6))
+plt.imshow(cv2.cvtColor(img_shi, cv2.COLOR_BGR2RGB))
+plt.title("Shi–Tomasi Corner Detection")
+plt.axis("off")
+plt.show()
+```
+
