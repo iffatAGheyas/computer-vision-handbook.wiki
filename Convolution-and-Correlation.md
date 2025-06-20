@@ -121,3 +121,31 @@ Given an image **I** and a kernel **K**, for each pixel _(x, y)_ we compute:
 3. Sum the result → place in the output image  
 
 *Note: No flipping of the kernel is done here.*
+
+## 🔢 Example: Correlation with a 3×3 Filter
+
+Imagine this 3×3 grayscale image:
+
+```text
+I = [ [10, 20, 30],
+      [40, 50, 60],
+      [70, 80, 90] ]
+```
+And a 3×3 kernel (similar to a Sobel X filter):
+
+```text
+K = [ [ 1,  0, -1],
+      [ 1,  0, -1],
+      [ 1,  0, -1] ]
+```
+At the centre pixel (1,1), whose original value is 50, the correlation is:
+```text
+G(1,1) = 10⋅1 + 20⋅0 + 30⋅(-1)
+       + 40⋅1 + 50⋅0 + 60⋅(-1)
+       + 70⋅1 + 80⋅0 + 90⋅(-1)
+       = (10 - 30) + (40 - 60) + (70 - 90)
+       = -60
+```text
+
+### 🧪 Python Code: Correlation with OpenCV
+
