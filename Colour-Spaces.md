@@ -77,7 +77,9 @@ print("HSV:", img_hsv.shape)
 print("YCrCb:", img_ycrcb.shape)
 ```
 ### Output:
+```text
 Original (BGR): (144, 349, 3)
 HSV: (144, 349, 3)
 YCrCb: (144, 349, 3)
+```
 
