@@ -57,7 +57,7 @@ Widely used in video and image compression (JPEG, MPEG).
 
 **Advantage:** Brightness can be processed separately, improving compression and lighting control.  
 
-# 🧪 Python Code: RGB → HSV and YCrCb Conversions :contentReference[oaicite:0]{index=0}
+# 🧪 Python Code: RGB → HSV and YCrCb Conversions 
 
 ```python
 import cv2
@@ -120,4 +120,13 @@ plt.axis("off")
 plt.tight_layout()
 plt.show()
 ```
+![image](https://github.com/user-attachments/assets/86f681be-a43b-4154-8cba-88beb44e3a1d)
+
+✅ **Summary Table**
+
+| Colour Space | Description             | Use Case                       |
+|--------------|-------------------------|--------------------------------|
+| **RGB**      | Red, Green, Blue        | Default format                 |
+| **HSV**      | Hue, Saturation, Value  | Colour filtering, segmentation |
+| **YCrCb**    | Luminance + Chrominance | Compression, illumination      |
 
