@@ -58,8 +58,9 @@ img_rgb  = cv2.imread("bird.jpg", cv2.IMREAD_COLOR)
 
 print(img_gray.shape)  # e.g. (300, 400)
 print(img_rgb.shape)   # e.g. (300, 400, 3)
-## 3. 🧰 Other Formats (Preview Only)
 ```
+## 3. 🧰 Other Formats (Preview Only)
+
 Covered in the next topic on colour spaces.
 
 | Format   | Description                           | Use Case                   |
