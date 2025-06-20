@@ -38,7 +38,7 @@ Superpixels are not individual pixels but clusters formed by grouping based on:
 ```python
 import cv2
 import matplotlib.pyplot as plt
-
+```
 # Read image
 img = cv2.imread("bird.jpg")
 
