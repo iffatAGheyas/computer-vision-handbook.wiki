@@ -13,24 +13,3 @@ In this module, we explore how to identify and describe distinctive points in im
 
 ---
 
-### Corner Detectors (Harris, Shi–Tomasi)
-
-*(Detect points with strong intensity variation in two directions.)*
-
----
-
-### Keypoints and Descriptors (SIFT, SURF, ORB)
-
-*(Extract invariant feature vectors for each keypoint.)*
-
----
-
-### Feature Matching (Brute-Force, FLANN)
-
-*(Compare descriptors to find correspondences between images.)*
-
----
-
-### Homographies & Transformations
-
-*(Estimate and apply geometric mappings to align images.)*  
