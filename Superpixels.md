@@ -99,3 +99,39 @@ Superpixel boundaries tend to align with real object edges, making subsequent se
 **Mid-Level Representation**  
 Acts as a bridge between raw pixels and high-level concepts (objects, textures), simplifying many vision tasks.  
 
+# 🔍 SLIC Superpixel Algorithm: Step by Step
+
+Simple Linear Iterative Clustering (SLIC) groups pixels into compact, colour-homogeneous regions (“superpixels”) with linear complexity. Below is the algorithm in easy-to-follow steps.
+
+---
+
+## 1. Initialise Cluster Centres
+
+1. **Choose grid interval**  
+   - Let **S = √(N / K)** where  
+     - *N* = number of pixels in the image  
+     - *K* = desired number of superpixels  
+   - Centres are placed on a regular S×S grid.
+
+2. **Perturb to low-gradient position**  
+   - For each initial centre, search the 3×3 neighbourhood for the lowest gradient pixel  
+   - This avoids placing centres on edges.
+
+---
+
+## 2. Assign Pixels to Nearest Cluster
+
+For *iter* = 1 … MaxIter:
+
+1. **Define search region**  
+   - For each cluster centre *Cᵢ* at (xᵢ, yᵢ), only pixels within a 2S×2S square around (xᵢ, yᵢ) are considered.  
+
+2. **Compute distance metric**  
+   For each candidate pixel *p* with colour (l, a, b) and spatial coords (x, y):
+   ```text
+   D = √(d_c² + (m/S)² ⋅ d_s²)
+   where
+     d_c  = √[(l − lᵢ)² + (a − aᵢ)² + (b − bᵢ)²]   (colour distance)
+     d_s  = √[(x − xᵢ)² + (y − yᵢ)²]               (spatial distance)
+     m    = compactness parameter (weight of spatial term)
+```
