@@ -30,7 +30,7 @@ K = (1/9) × [ [1, 1, 1],
 ```
 At the centre pixel (position (1,1)), correlation yields:
 
-``text
+```text
 Output = (1/9) × (10 + 20 + 30 + 40 + 50 + 60 + 70 + 80 + 90)
        = 450 / 9
        = 50
@@ -38,3 +38,35 @@ Output = (1/9) × (10 + 20 + 30 + 40 + 50 + 60 + 70 + 80 + 90)
 So the central pixel becomes 50, the average of its 3×3 neighbourhood.
 
 
+## 🐍 Python Example (OpenCV)
+
+```python
+import cv2
+import numpy as np
+import matplotlib.pyplot as plt
+
+# Load grayscale image
+img_gray = cv2.imread("bird.jpg", cv2.IMREAD_GRAYSCALE)
+
+# Define a 3×3 averaging kernel
+kernel = np.ones((3, 3), np.float32) / 9
+
+# Apply filtering (correlation)
+filtered = cv2.filter2D(img_gray, -1, kernel)
+
+# Display results
+plt.figure(figsize=(10, 5))
+
+plt.subplot(1, 2, 1)
+plt.imshow(img_gray, cmap="gray")
+plt.title("Original")
+plt.axis("off")
+
+plt.subplot(1, 2, 2)
+plt.imshow(filtered, cmap="gray")
+plt.title("After Convolution (Averaging)")
+plt.axis("off")
+
+plt.tight_layout()
+plt.show()
+```
