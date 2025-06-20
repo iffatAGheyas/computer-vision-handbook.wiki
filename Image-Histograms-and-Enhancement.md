@@ -152,9 +152,14 @@ Low-contrast images often have pixel values cramped into a narrow band (e.g. 0â€
   Probability of intensity `i` over all `N` pixels
 
 - **Cumulative Distribution Function (CDF)**  
-```text
-CDF(i) = Î£_{j=0}^i p(j)
-```
+![image](https://github.com/user-attachments/assets/1c9ff491-480f-429b-b6ef-0c14079497f1)
+Intensity remapping
+![image](https://github.com/user-attachments/assets/12cbfa6e-9960-4932-9f57-ebe933c9bab2)
+where L = number of levels (256 for 8-bit images).
+
+Darker, overpopulated intensities stretch apart; sparse intensities compress to fill gaps.
+
+
 
 
 
