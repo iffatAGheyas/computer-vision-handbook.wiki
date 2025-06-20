@@ -1,4 +1,4 @@
-# 📊 Image Histograms & Enhancement :contentReference[oaicite:0]{index=0}
+# 📊 Image Histograms & Enhancement 
 
 Histograms are a powerful tool for analysing and enhancing image contrast by showing the distribution of pixel intensities.
 
@@ -45,3 +45,41 @@ plt.show()
 ### Example Histogram Plot
 ![image](https://github.com/user-attachments/assets/f25c20f7-d26b-4f75-8858-454b3be0a269)
 
+# 🧳 Histogram Enhancement Techniques :contentReference[oaicite:0]{index=0}
+
+Histogram-based methods adjust the distribution of pixel intensities to improve image contrast. This section covers **Contrast Stretching (Normalization)**—a simple yet effective global enhancement technique.
+
+---
+
+## 🎨 Contrast Stretching (Normalization)
+
+Contrast Stretching remaps pixel values so they span the full intensity range [0–255], boosting contrast in washed-out images.
+
+### Why It’s Needed
+
+A low-contrast image has its pixel values crammed into a narrow band (e.g. [90, 150]) instead of the full [0, 255], making the scene look dull—imagine a song played quietly between volume levels 40 and 60.
+
+### Implementation
+
+```python
+import cv2
+import matplotlib.pyplot as plt
+
+# Normalize pixel values to [0, 255]
+img_stretched = cv2.normalize(img_gray, None, 0, 255, cv2.NORM_MINMAX)
+
+# Compare original vs stretched
+plt.figure(figsize=(10, 4))
+plt.subplot(1, 2, 1)
+plt.imshow(img_gray, cmap='gray'); plt.title("Original")
+plt.subplot(1, 2, 2)
+plt.imshow(img_stretched, cmap='gray'); plt.title("Contrast Stretched")
+plt.show()
+```
+### Mathematical Formula
+```text
+I' = (I − Iₘᵢₙ) / (Iₘₐₓ − Iₘᵢₙ) × (newₘₐₓ − newₘᵢₙ) + newₘᵢₙ
+
+# For 8-bit images (newₘᵢₙ = 0, newₘₐₓ = 255):
+I' = (I − Iₘᵢₙ) / (Iₘₐₓ − Iₘᵢₙ) × 255
+```
