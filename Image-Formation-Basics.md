@@ -39,7 +39,23 @@ Each channel is itself a grayscale matrix (values 0–255). Stacking these three
 Red:   120  
 Green:  80  
 Blue:   20  
- 
+
+ ### 3. 🌈 Colour Image Formation (RGB)
+
+Colour images are composed by stacking three separate channels:
+
+- **R** = Red  
+- **G** = Green  
+- **B** = Blue  
+
+Each channel is itself a grayscale matrix (values 0–255). Stacking these three matrices produces the full-colour image.
+
+**Example (single pixel):**
+```text
+Red:   120  
+Green:  80  
+Blue:   20  ...
+
   
 
 
