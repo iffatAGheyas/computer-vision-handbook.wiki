@@ -43,3 +43,16 @@ Very useful for colour-based filtering (e.g. detecting red objects).
 Pure red:  [H=0, S=255, V=255]  
 Light red: [H=0, S=100, V=255]  
 ```
+#### 🎥 YCrCb (Luminance + Chrominance)
+
+Separates **Y** (luminance/brightness) from **Cr** and **Cb** (red and blue chroma).
+
+Widely used in video and image compression (JPEG, MPEG).
+
+| Component | Meaning                     |
+|-----------|-----------------------------|
+| **Y**       | Luminance (brightness)      |
+| **Cr**      | Red-difference chroma       |
+| **Cb**      | Blue-difference chroma      |
+
+**Advantage:** Brightness can be processed separately, improving compression and lighting control.  
