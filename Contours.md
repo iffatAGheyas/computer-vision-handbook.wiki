@@ -36,6 +36,8 @@ plt.title(f"{num_labels - 1} Connected Components Found")
 plt.axis("off")
 plt.show()
 ```
+![image](https://github.com/user-attachments/assets/c352c481-d6bf-4439-9908-568c31632243)
+
 **Output:**
 
 - `num_labels`: total components (including background)  
@@ -80,7 +82,8 @@ plt.axis("off")
 plt.show()
 ```
 
-![image](https://github.com/user-attachments/assets/c352c481-d6bf-4439-9908-568c31632243)
+![image](https://github.com/user-attachments/assets/fc447f90-f160-4245-a296-0b6bb44f9349)
+
 
 **Output:**
 
@@ -89,14 +92,20 @@ plt.show()
 
 ---
 
-## 2. Contours — The Outlines of Shapes
+### Key Parameters in `cv2.findContours`
 
-Contours are curves joining all continuous points along the boundary of shapes in a binary image. They serve as the “skeleton” of object outlines.
+| Parameter               | Meaning                                 |
+|-------------------------|-----------------------------------------|
+| `cv2.RETR_EXTERNAL`     | Retrieve only outermost contours        |
+| `cv2.RETR_TREE`         | Retrieve all contours + hierarchy info  |
+| `cv2.CHAIN_APPROX_SIMPLE` | Compress horizontal/vertical segments  |
 
-**Use Cases**
+---
 
-- Shape analysis  
-- Object detection and counting  
-- Measuring area, perimeter, aspect ratio  
+✅ **Summary**
 
-
+| Tool                  | Purpose                     | Function                    |
+|-----------------------|-----------------------------|-----------------------------|
+| **Connected Components** | Label isolated regions       | `cv2.connectedComponents()` |
+| **Contours**            | Find shape outlines          | `cv2.findContours()`        |
+| **Draw Contours**       | Visualise contours on image  | `cv2.drawContours()`        |
