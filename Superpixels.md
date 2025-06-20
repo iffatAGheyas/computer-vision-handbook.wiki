@@ -88,15 +88,4 @@ Wherever `mask == 255`, we draw a red boundary, highlighting the borders between
 
 ---
 
-## Why It’s Useful
-
-**Computational Efficiency**  
-Downsamples the image into a few hundred regions rather than millions of pixels.
-
-**Edge Preservation**  
-Superpixel boundaries tend to align with real object edges, making subsequent segmentation or feature-extraction steps more accurate.
-
-**Mid-Level Representation**  
-Acts as a bridge between raw pixels and high-level concepts (objects, textures), simplifying many vision tasks.  
-
 
