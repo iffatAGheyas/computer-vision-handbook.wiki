@@ -40,3 +40,9 @@ plt.title("Harris Corner Detection")
 plt.axis("off")
 plt.show()
 ```
+
+![image](https://github.com/user-attachments/assets/3175f3f0-d802-46b3-864e-eafa0876b625)
+
+## 2. Shi–Tomasi Corner Detector
+### Insight
+Shi & Tomasi propose using the minimum eigenvalue of 𝑀 directly:
