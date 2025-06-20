@@ -33,11 +33,13 @@ Colour images are composed by stacking three separate channels:
 - **B** = Blue  
 
 Each channel is itself a grayscale matrix (values 0–255). Stacking these three matrices produces the full-colour image.
-**Example (single pixel):**
 
-Red:   120  
-Green:  80  
-Blue:   20  
+**Example (single pixel):**
+````text`
+`Red:   120  `
+`Green:  80  `
+`Blue:   20`  
+  
 
 
 ### 4. 🧰 Other Image Formats (You’ll Encounter Later)
