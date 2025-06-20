@@ -79,3 +79,24 @@ plt.title(f"{len(contours)} Contours Found")
 plt.axis("off")
 plt.show()
 ```
+
+![image](https://github.com/user-attachments/assets/c352c481-d6bf-4439-9908-568c31632243)
+
+**Output:**
+
+- `num_labels`: total components (including background)  
+- `labels_img`: image where each pixel is marked with its component ID  
+
+---
+
+## 2. Contours — The Outlines of Shapes
+
+Contours are curves joining all continuous points along the boundary of shapes in a binary image. They serve as the “skeleton” of object outlines.
+
+**Use Cases**
+
+- Shape analysis  
+- Object detection and counting  
+- Measuring area, perimeter, aspect ratio  
+
+
