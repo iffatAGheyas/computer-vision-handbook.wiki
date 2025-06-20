@@ -24,21 +24,7 @@ A **grayscale image** records only light intensity—no colour. Each pixel value
 
 ![image](https://github.com/user-attachments/assets/5a8a4bf9-f539-4a0c-848e-99d616dbecd4)
 
-### 3. 🌈 Colour Image Formation (RGB)
 
-Colour images are composed by stacking three separate channels:
-
-- **R** = Red  
-- **G** = Green  
-- **B** = Blue  
-
-Each channel is itself a grayscale matrix (values 0–255). Stacking these three matrices produces the full-colour image.
-
-**Example (single pixel):**
-```text
-Red:   120  
-Green:  80  
-Blue:   20  
 
  ### 3. 🌈 Colour Image Formation (RGB)
 
