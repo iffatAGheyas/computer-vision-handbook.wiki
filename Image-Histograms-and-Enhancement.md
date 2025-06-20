@@ -114,7 +114,7 @@ Imagine dots drawn on a rubber band, all clustered near the middle. Stretching t
 
 > **Tip:** For uneven lighting or to limit over-amplification, consider **CLAHE** (Contrast Limited Adaptive Histogram Equalization).  
 
-# B. Histogram Equalization :contentReference[oaicite:0]{index=0}
+# B. Histogram Equalization 
 
 Histogram Equalization is a **nonlinear** contrast‐enhancement technique that redistributes pixel intensities to produce a more uniform histogram, revealing detail in dark or washed‐out images.
 
@@ -153,6 +153,8 @@ Low-contrast images often have pixel values cramped into a narrow band (e.g. 0�
 
 - **Cumulative Distribution Function (CDF)**  
   ```text
-  CDF(i) = Σ_{j=0}^i p(j)
+  
+![image](https://github.com/user-attachments/assets/c00cf551-2ec8-4cad-a508-727121caceac)
+
 ```
 
