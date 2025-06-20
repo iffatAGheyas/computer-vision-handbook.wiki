@@ -1,0 +1,12 @@
+# 🖼️ Module 2: Digital Image Fundamentals
+
+Welcome to Module 2, where we delve into how images are represented, stored and processed in their raw digital form. You’ll learn about fundamental image formats, the various colour spaces used in vision tasks, the principles of sampling and quantisation, and how histograms can be used to analyse and enhance images.
+
+---
+
+## 📑 Contents
+
+1. [Image Representation: Grayscale, RGB, etc.](#image-representation-grayscale-rgb-etc)  
+2. [Colour Spaces (RGB, HSV, YCrCb)](#colour-spaces-rgb-hsv-ycrcb)  
+3. [Sampling and Quantisation](#sampling-and-quantisation)  
+4. [Image Histograms and Enhancement](#image-histograms-and-enhancement) 
