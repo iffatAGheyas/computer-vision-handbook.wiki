@@ -153,8 +153,11 @@ Low-contrast images often have pixel values cramped into a narrow band (e.g. 0â€
 
 - **Cumulative Distribution Function (CDF)**  
 ![image](https://github.com/user-attachments/assets/1c9ff491-480f-429b-b6ef-0c14079497f1)
+
 Intensity remapping
+
 ![image](https://github.com/user-attachments/assets/12cbfa6e-9960-4932-9f57-ebe933c9bab2)
+
 where L = number of levels (256 for 8-bit images).
 
 Darker, overpopulated intensities stretch apart; sparse intensities compress to fill gaps.
