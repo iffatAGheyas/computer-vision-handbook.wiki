@@ -1,5 +1,4 @@
-# 🎛️ Edge Detection (Sobel & Canny) :contentReference[oaicite:0]{index=0}
-
+# 🎛️ Edge Detection (Sobel & Canny) 
 Edge detection extracts the “skeleton” of shapes in an image by finding where pixel values change rapidly (e.g., dark→bright or object→background). It’s a fundamental step in many vision tasks, from feature extraction to object recognition.
 
 ---
@@ -31,3 +30,47 @@ Gy = [ [-1, -2, -1],
        [  0,  0,  0],
        [  1,  2,  1] ]
 ```
+These emphasize intensity changes along the x- or y-axis.
+
+### 🐍 Python Example (OpenCV)
+```python
+import cv2
+import matplotlib.pyplot as plt
+
+# Load image in grayscale
+img = cv2.imread("bird.jpg", cv2.IMREAD_GRAYSCALE)
+
+# Apply Sobel filters
+sobel_x = cv2.Sobel(img, cv2.CV_64F, 1, 0, ksize=3)
+sobel_y = cv2.Sobel(img, cv2.CV_64F, 0, 1, ksize=3)
+
+# Convert to absolute values
+sobel_x = cv2.convertScaleAbs(sobel_x)
+sobel_y = cv2.convertScaleAbs(sobel_y)
+
+# Combine both directions
+sobel_combined = cv2.addWeighted(sobel_x, 0.5, sobel_y, 0.5, 0)
+
+# Display results without axes
+plt.figure(figsize=(12, 4))
+
+plt.subplot(1, 3, 1)
+plt.imshow(sobel_x, cmap="gray")
+plt.title("Sobel X")
+plt.axis("off")
+
+plt.subplot(1, 3, 2)
+plt.imshow(sobel_y, cmap="gray")
+plt.title("Sobel Y")
+plt.axis("off")
+
+plt.subplot(1, 3, 3)
+plt.imshow(sobel_combined, cmap="gray")
+plt.title("Combined Edges")
+plt.axis("off")
+
+plt.tight_layout()
+plt.show()
+```
+![image](https://github.com/user-attachments/assets/2a6cb5e7-eeaf-4dd6-aec2-8a2a5b0e2a2e)
+
