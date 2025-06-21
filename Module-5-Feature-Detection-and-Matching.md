@@ -9,7 +9,7 @@ In this module, we explore how to identify and describe distinctive points in im
 1. [Corner Detectors (Harris, Shi–Tomasi)](https://github.com/iffatAGheyas/computer-vision-handbook/wiki/Corner-Detectors)  
 2. [Keypoints and Descriptors (SIFT, SURF, ORB)](https://github.com/iffatAGheyas/computer-vision-handbook/wiki/Keypoints-and-Descriptors)  
 3. [Feature Matching (Brute-Force, FLANN)](https://github.com/iffatAGheyas/computer-vision-handbook/wiki/Feature-Matching)  
-4. [Homographies & Transformations](#homographies--transformations)  
+4. [Homographies & Transformations](https://github.com/iffatAGheyas/computer-vision-handbook/wiki/Homographies)  
 
 ---
 
