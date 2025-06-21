@@ -1,4 +1,4 @@
-# 📊 Object Tracking Using Kalman Filters :contentReference[oaicite:0]{index=0}
+# 📊 Object Tracking Using Kalman Filters 
 
 A **Kalman filter** is a recursive predictive algorithm that estimates the state of a dynamic system—such as the position of a moving object—even when observations are noisy or partially missing. It “guesses” where the object is now and where it will be next.
 
@@ -31,5 +31,96 @@ The Kalman filter alternates between two phases each frame:
 Typically the state vector includes:
 **Position** (x, y)  
 **Velocity** 
+
 ![image](https://github.com/user-attachments/assets/865c119c-6d79-4a78-af4f-954511d874ad)
-  
+ 
+## 🧪 Step-by-Step Code: Object Tracking with Kalman Filter
+```python
+import cv2
+import numpy as np
+import matplotlib.pyplot as plt
+
+# 1. Create Kalman filter with 4 state vars (x, y, dx, dy) and 2 measurements (x, y)
+kf = cv2.KalmanFilter(4, 2)
+
+# 2. Define transition matrix (how state evolves)
+kf.transitionMatrix = np.array([
+    [1, 0, 1, 0],
+    [0, 1, 0, 1],
+    [0, 0, 1, 0],
+    [0, 0, 0, 1]
+], np.float32)
+
+# 3. Define measurement matrix (what we observe)
+kf.measurementMatrix = np.array([
+    [1, 0, 0, 0],
+    [0, 1, 0, 0]
+], np.float32)
+
+# 4. Add process & measurement noise
+kf.processNoiseCov     = np.eye(4, dtype=np.float32) * 1e-3
+kf.measurementNoiseCov = np.eye(2, dtype=np.float32) * 1
+
+# 5. Simulate true positions & noisy measurements
+true_positions = []
+measured_positions = []
+predicted_positions = []
+
+x, y, dx, dy = 100, 100, 2, 1
+for _ in range(80):
+    # true motion
+    x += dx; y += dy
+    true_positions.append((x, y))
+    # noisy measurement
+    mx = x + np.random.randn() * 5
+    my = y + np.random.randn() * 5
+    measured_positions.append((mx, my))
+    # predict
+    pred = kf.predict()
+    # correct with measurement
+    kf.correct(np.array([[mx], [my]], np.float32))
+    predicted_positions.append((pred[0], pred[1]))
+
+# 6. Plot results
+tp = np.array(true_positions)
+mp = np.array(measured_positions)
+pp = np.array(predicted_positions)
+
+plt.figure(figsize=(8, 6))
+plt.plot(tp[:,0], tp[:,1],  label="True",           color="black")
+plt.scatter(mp[:,0], mp[:,1], label="Measured",       color="red",   s=10)
+plt.plot(pp[:,0], pp[:,1],  label="Kalman Prediction", color="green")
+plt.gca().invert_yaxis()  # match image coords
+plt.xlabel("X Position")
+plt.ylabel("Y Position")
+plt.title("Kalman Filter Object Tracking")
+plt.legend()
+plt.grid(True)
+plt.show()
+```
+## 🔍 What You’ll See
+
+- **Black line** = true motion  
+- **Red dots** = noisy measurements  
+- **Green line** = Kalman-filtered smooth tracking  
+
+---
+
+## 🗓️ When to Use Kalman Filters in Computer Vision
+
+| Use Case                   | Why Kalman Helps                            |
+|----------------------------|---------------------------------------------|
+| Real-time object tracking  | Predicts motion between frames              |
+| Handling occlusion         | Continues predicting when object disappears |
+| Noisy detections (blobs)   | Smooths out jittery measurements            |
+
+---
+
+✅ **Summary**
+
+| Kalman Filter Role | Description                                   |
+|--------------------|-----------------------------------------------|
+| **Predict**        | Guess next state from current state           |
+| **Correct**        | Update guess based on observation             |
+| **Advantage**      | Smooth, noise-resistant tracking              |
+ 
