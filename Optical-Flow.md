@@ -94,6 +94,11 @@ cap.release()
 ```
 ![image](https://github.com/user-attachments/assets/91c045c2-114e-4793-8c04-70c6873decc2)
 
+## ✅ What You Should See:
+* Red dots: where the features have moved to
+
+* Green lines: showing the direction and distance of movement between frame 1 and frame 2
+
 ## 📋 What the Code Does
 
 | Step | Description                                      |
