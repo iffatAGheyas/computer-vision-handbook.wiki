@@ -120,3 +120,85 @@ cap.release()
 | **Use Case**             | Object tracking, motion estimation, camera movement |
 
 
+# 🎥 Farneback Optical Flow — Step-by-Step :contentReference[oaicite:0]{index=0}
+
+Farneback Optical Flow computes a **dense** motion field—estimating a motion vector for **every** pixel between two frames, unlike sparse methods that track only a few keypoints.
+
+---
+
+## 🌟 What Is Farneback Optical Flow?
+
+- **Dense**: produces a complete flow field (motion for all pixels)  
+- **Comprehensive**: captures detailed motion maps across the image  
+
+---
+
+## 📊 When to Use It?
+
+| Method           | Characteristics                 | Trade-off                        |
+|------------------|---------------------------------|----------------------------------|
+| **Lucas–Kanade** | Sparse (few points)             | Fast, good for tracking; light load |
+| **Farneback**    | Dense (all pixels)              | More detailed motion; higher compute cost |
+
+---
+
+## 🐍 Step-by-Step Code: Farneback Optical Flow
+```python
+import cv2
+import numpy as np
+import matplotlib.pyplot as plt
+
+# 1. Load two frames from video
+cap = cv2.VideoCapture("baby.mp4")
+cap.set(cv2.CAP_PROP_POS_FRAMES, 0)
+_, frame1 = cap.read()
+cap.set(cv2.CAP_PROP_POS_FRAMES, 20)
+_, frame2 = cap.read()
+cap.release()
+
+# 2. Convert to grayscale
+gray1 = cv2.cvtColor(frame1, cv2.COLOR_BGR2GRAY)
+gray2 = cv2.cvtColor(frame2, cv2.COLOR_BGR2GRAY)
+
+# 3. Compute dense optical flow
+flow = cv2.calcOpticalFlowFarneback(
+    gray1, gray2, None,
+    pyr_scale=0.5, levels=3, winsize=15,
+    iterations=3, poly_n=5, poly_sigma=1.2, flags=0
+)
+
+# 4. Convert flow to HSV for visualization
+mag, ang = cv2.cartToPolar(flow[...,0], flow[...,1])
+hsv = np.zeros_like(frame1)
+hsv[...,1] = 255                   # full saturation
+hsv[...,0] = ang * 180 / np.pi / 2 # hue = direction
+hsv[...,2] = cv2.normalize(mag, None, 0, 255, cv2.NORM_MINMAX)
+
+rgb_flow = cv2.cvtColor(hsv, cv2.COLOR_HSV2RGB)
+
+# 5. Display result
+plt.figure(figsize=(8, 6))
+plt.imshow(rgb_flow)
+plt.title("Farneback Dense Optical Flow (baby.mp4)")
+plt.axis("off")
+plt.show()
+```
+![image](https://github.com/user-attachments/assets/335c6d4e-4623-495d-87d8-c85198f53f94)
+
+## 🎨 Output Interpretation
+
+- 🌈 **Hue (colour)** = direction of motion  
+- 💡 **Brightness** = speed (magnitude) of motion  
+- **Black areas** = no detected motion (static background)  
+
+---
+
+✅ **Summary**
+
+| Feature         | Description                                              |
+| --------------- | -------------------------------------------------------- |
+| **Dense flow**      | Estimates motion vectors at every pixel                  |
+| **Output format**   | 2-channel flow field (`dx, dy`)                          |
+| **Visualization**   | Converted to HSV → RGB (hue = direction, value = speed) |
+| **Strength**        | High-detail motion maps and flow fields                  |
+| **Limitation**      | Slower than sparse methods (e.g. Lucas–Kanade)           |
