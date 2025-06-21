@@ -120,7 +120,7 @@ cap.release()
 | **Use Case**             | Object tracking, motion estimation, camera movement |
 
 
-# 🎥 Farneback Optical Flow — Step-by-Step :contentReference[oaicite:0]{index=0}
+# 🎥 Farneback Optical Flow — Step-by-Step 
 
 Farneback Optical Flow computes a **dense** motion field—estimating a motion vector for **every** pixel between two frames, unlike sparse methods that track only a few keypoints.
 
