@@ -1,4 +1,4 @@
-# 🔗 Feature Matching (Brute-Force & FLANN) :contentReference[oaicite:0]{index=0}
+# 🔗 Feature Matching (Brute-Force & FLANN) 
 
 Once you’ve detected keypoints and extracted descriptors from two images, **feature matching** finds correspondences between them. This step is critical for alignment, recognition and 3D reconstruction.
 
@@ -64,3 +64,58 @@ plt.title("Brute-Force ORB Matching")
 plt.axis("off")
 plt.show()
 ```
+![image](https://github.com/user-attachments/assets/9050449a-392d-421f-84f1-2f6d1f337724)
+
+### 🧪 FLANN Matcher (SIFT + Ratio Test)
+```python
+import cv2
+import matplotlib.pyplot as plt
+
+# Load grayscale images
+img1 = cv2.imread("bird1.jpg", cv2.IMREAD_GRAYSCALE)
+img2 = cv2.imread("bird2.jpg", cv2.IMREAD_GRAYSCALE)
+
+# SIFT detector
+sift = cv2.SIFT_create()
+kp1, des1 = sift.detectAndCompute(img1, None)
+kp2, des2 = sift.detectAndCompute(img2, None)
+
+# FLANN matcher setup
+index_params = dict(algorithm=cv2.FLANN_INDEX_KDTREE, trees=5)
+search_params = dict(checks=50)
+flann = cv2.FlannBasedMatcher(index_params, search_params)
+
+# KNN match and Lowe's ratio test
+matches = flann.knnMatch(des1, des2, k=2)
+good = [m for m, n in matches if m.distance < 0.7 * n.distance]
+
+# Draw good matches
+matched_img = cv2.drawMatches(
+    img1, kp1, img2, kp2, good, None, flags=2
+)
+
+plt.figure(figsize=(15, 5))
+plt.imshow(matched_img, cmap="gray")
+plt.title("FLANN + SIFT Matching (Ratio Test)")
+plt.axis("off")
+plt.show()
+```
+![image](https://github.com/user-attachments/assets/5e87ef4e-7924-43f2-a3eb-b5a1e1aba11a)
+
+### 📐 Key Concepts
+
+| Concept             | Description                                 |
+|---------------------|---------------------------------------------|
+| `crossCheck=True`   | Ensure mutual matching (A→B and B→A)         |
+| `distance`          | Difference between descriptor vectors       |
+| **Lowe’s Ratio Test** | Filters weak matches—improves match reliability |
+
+---
+
+### ✅ Summary
+
+| Matcher        | Best For                        | Notes                               |
+|----------------|---------------------------------|-------------------------------------|
+| **Brute-Force** | Small datasets, high accuracy   | Works with any descriptor           |
+| **FLANN**       | Large datasets, high speed      | Best for float descriptors (SIFT/SURF) |
+
