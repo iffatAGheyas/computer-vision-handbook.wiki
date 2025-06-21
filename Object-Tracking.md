@@ -32,7 +32,8 @@ Typically the state vector includes:
 **Position** (x, y)  
 **Velocity** 
 
-![image](https://github.com/user-attachments/assets/865c119c-6d79-4a78-af4f-954511d874ad)
+![image](https://github.com/user-attachments/assets/716dcf61-a60b-4fd2-ad58-a31f80ee063f)
+
  
 ## 🧪 Step-by-Step Code: Object Tracking with Kalman Filter
 ```python
