@@ -58,5 +58,28 @@ plt.show()
 
 ### 🐍 SIFT Example
 ```python
-aaa
+import cv2
+import matplotlib.pyplot as plt
+
+# Load image in grayscale
+img = cv2.imread("bird1.jpg", cv2.IMREAD_GRAYSCALE)
+
+# Create SIFT detector (requires opencv-contrib-python)
+sift = cv2.SIFT_create()
+
+# Detect keypoints and compute descriptors
+keypoints, descriptors = sift.detectAndCompute(img, None)
+
+# Draw rich keypoints
+img_sift = cv2.drawKeypoints(
+    img, keypoints, None,
+    flags=cv2.DRAW_MATCHES_FLAGS_DRAW_RICH_KEYPOINTS
+)
+
+# Display
+plt.imshow(img_sift, cmap='gray')
+plt.title(f"SIFT Keypoints: {len(keypoints)} found")
+plt.axis("off")
+plt.show()
 ```
+Note: SIFT is available via opencv-contrib-python.
