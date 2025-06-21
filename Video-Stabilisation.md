@@ -102,3 +102,18 @@ cap.release()
 out.release()
 cv2.destroyAllWindows()
 ```
+## 🔍 Output
+
+- **Input video:** shaky or jittery  
+- **Output video:** stored as `stabilized.avi`, noticeably smoother  
+
+---
+
+✅ **Summary**
+
+| Step                | Purpose                               |
+|---------------------|---------------------------------------|
+| **Feature Tracking**   | Find matching points in each frame    |
+| **Estimate Transform** | Determine how the camera moved        |
+| **Inverse Warp**       | Shift frame to compensate motion      |
+| **Write Output**       | Save the stabilized video             |
