@@ -71,3 +71,102 @@ plt.tight_layout()
 plt.show()
 ```
 ![image](https://github.com/user-attachments/assets/576eea5c-4ef6-40fb-8ad6-536f786a2cb8)
+
+## 📋 Recap: What This Code Does
+
+| Step   | Description                                              |
+|--------|----------------------------------------------------------|
+| 1–2    | Load images, detect SIFT features & compute descriptors  |
+| 3–4    | Match descriptors with FLANN & apply Lowe’s ratio test   |
+| 5–6    | Extract matched keypoint coordinates & compute the 3×3 homography |
+| 7      | Warp the first image using `warpPerspective()`           |
+| 8–9    | Visualise the matched keypoints and the warped image     |
+
+---
+
+## 🌐 Geometric Transformations — The Big Picture
+
+Any operation that changes position, shape, or orientation of pixels.
+
+| Transformation   | What It Does                               | Matrix Size |
+|------------------|--------------------------------------------|-------------|
+| **Translation**      | Move image left/right/up/down              | 2×3         |
+| **Rotation**         | Rotate around a point                      | 2×3         |
+| **Scaling**          | Zoom in/out                                | 2×3         |
+| **Affine Transform** | Preserve straight lines & parallelism      | 2×3         |
+| **Homography**       | General 2D→2D transform (projective)       | 3×3         |
+
+## 🐍 Code: Example of Affine Transformation
+```python
+import cv2
+import numpy as np
+import matplotlib.pyplot as plt
+
+# Load the image
+image = cv2.imread('bird1.jpg')
+image = cv2.cvtColor(image, cv2.COLOR_BGR2RGB)  # Convert to RGB for correct display in matplotlib
+
+# Image dimensions
+h, w = image.shape[:2]
+
+# Define a 3×3 affine transformation matrix in homogeneous coordinates
+# This example applies: scale, shear, rotate a bit, and translate
+affine_matrix_3x3 = np.array([
+    [1.2, 0.2, 50],   # a little scale and shear + translation in x
+    [-0.2, 1.1, 30],  # a little rotation and scale + translation in y
+    [0, 0, 1]         # homogeneous row
+], dtype=np.float32)
+
+# Extract the 2×3 part for cv2.warpAffine (since it expects 2x3)
+affine_matrix_2x3 = affine_matrix_3x3[:2, :]
+
+# Apply the affine transformation
+transformed = cv2.warpAffine(image, affine_matrix_2x3, (w, h))
+
+# Show the original and transformed image side-by-side
+plt.figure(figsize=(10, 5))
+plt.subplot(1, 2, 1)
+plt.title("Original Image")
+plt.imshow(image)
+plt.axis('off')
+
+plt.subplot(1, 2, 2)
+plt.title("Affine Transformed Image")
+plt.imshow(transformed)
+plt.axis('off')
+
+plt.tight_layout()
+plt.show()
+```
+![image](https://github.com/user-attachments/assets/e1baa631-5e9e-4fb8-b17c-75e8f02b9568)
+## 🔖 Homography — A Special Geometric Transformation
+
+- **Most general planar transform**  
+- **Models perspective** (e.g. camera tilt)  
+- **Maps any 4 points** in one plane to 4 points in another  
+
+---
+
+### Q&A
+
+| Question                                           | Answer                                                      |
+| -------------------------------------------------- | ----------------------------------------------------------- |
+| Is homography a geometric transformation?          | ✅ Yes — it’s a type of geometric transform                 |
+| Are all geometric transforms homographies?         | ❌ No — simpler transforms (scaling, rotation) are not      |
+
+---
+
+### Visual Example
+
+- **Affine transforms** cannot correct perspective distortion  
+- **Homographies** straighten a tilted photo of a page, making it appear head-on  
+
+---
+
+✅ **Summary**
+
+| Term                      | Definition                                                 |
+| ------------------------- | ---------------------------------------------------------- |
+| **Geometric Transformation** | Any operation that repositions image pixels               |
+| **Homography**            | Most general 2D transform (represented by a 3×3 matrix)    |
+| **Use Cases**             | Align images, correct perspective, stitch panoramas       |
