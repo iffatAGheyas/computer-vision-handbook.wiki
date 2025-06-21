@@ -37,7 +37,7 @@ Dive into the world of Computer Vision through a hands-on, module-based programm
 - Feature matching (Brute-force, FLANN)  
 - Homographies and transformations  
 
-### 🎞️ [Module 6: Motion & Video Analysis](wiki/Module-6-Motion-and-Video-Analysis)
+### 🎞️ [Module 6: Motion & Video Analysis](https://github.com/iffatAGheyas/computer-vision-handbook/wiki/Module-6:-Motion-&-Video-Analysis)
 - Optical flow (Lucas–Kanade, Farneback)  
 - Background subtraction  
 - Object tracking (Kalman filters, Mean-Shift, CamShift)  
