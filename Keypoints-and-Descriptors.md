@@ -33,5 +33,24 @@ Descriptors are numerical vectors (e.g. 32–128 dimensions) that describe the l
 ### 🐍 ORB Example
 
 ```python
-aaa
+import cv2
+import matplotlib.pyplot as plt
+
+# Load image in grayscale
+img = cv2.imread("bird1.jpg", cv2.IMREAD_GRAYSCALE)
+
+# Create ORB detector
+orb = cv2.ORB_create()
+
+# Detect keypoints and compute descriptors
+keypoints, descriptors = orb.detectAndCompute(img, None)
+
+# Draw keypoints
+img_orb = cv2.drawKeypoints(img, keypoints, None, color=(0, 255, 0))
+
+# Display
+plt.imshow(img_orb, cmap='gray')
+plt.title(f"ORB Keypoints: {len(keypoints)} found")
+plt.axis("off")
+plt.show()
 ```
