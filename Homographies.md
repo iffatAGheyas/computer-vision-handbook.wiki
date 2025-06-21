@@ -70,3 +70,4 @@ plt.axis("off")
 plt.tight_layout()
 plt.show()
 ```
+![image](https://github.com/user-attachments/assets/576eea5c-4ef6-40fb-8ad6-536f786a2cb8)
