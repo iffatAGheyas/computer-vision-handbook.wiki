@@ -125,7 +125,7 @@ plt.show()
 | **Correct**        | Update guess based on observation             |
 | **Advantage**      | Smooth, noise-resistant tracking              |
 
-# 🎯 Object Tracking with Mean-Shift :contentReference[oaicite:0]{index=0}
+# 🎯 Object Tracking with Mean-Shift 
 
 Mean-Shift is a simple, histogram-based tracking algorithm that locates an object by iteratively shifting a search window to maximize the similarity between the target’s appearance model (colour histogram) and the current frame.
 
@@ -212,4 +212,27 @@ cap.release()
 cv2.destroyAllWindows()
 print(f"✅ Saved {snapshot_count} snapshots in '{output_dir}/'")
 ```
+![image](https://github.com/user-attachments/assets/17c90e39-4a00-45f8-945b-34a4babcd449)
+
+## 🖼️ Sample Output
+
+Snapshots are saved in `tracking_snapshots/` with the object enclosed in a green box each time the window shifts.
+
+---
+
+## 📋 Summary: What Each Output Means
+
+| Output                     | Purpose                                          |
+|----------------------------|--------------------------------------------------|
+| Video frames with green box | The tracker shifts the window to follow the object |
+
+---
+
+## ✅ Strengths & Limitations
+
+| Strengths                           | Limitations                                               |
+|-------------------------------------|-----------------------------------------------------------|
+| Simple and fast                     | Poor handling of scale changes                            |
+| Works using only colour histograms  | Struggles with occlusion or dramatic background changes   |
+| Effective for distinct colours      | Fails if the object’s appearance changes significantly   |
  
