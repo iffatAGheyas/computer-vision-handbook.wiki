@@ -84,6 +84,8 @@ plt.show()
 ```
 Note: SIFT is available via opencv-contrib-python.
 
+![image](https://github.com/user-attachments/assets/ac860dae-fd79-4003-a329-52853fe9b060)
+
 ### Descriptor Details
 
 | Feature             | ORB                 | SIFT               |
