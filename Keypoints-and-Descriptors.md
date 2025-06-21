@@ -14,6 +14,14 @@ Keypoints are visually distinctive and stable points in an image—often corners
 
 ---
 
+✅ **Summary**
+
+| Method | Descriptor    | Best For                            |
+|--------|---------------|-------------------------------------|
+| **SIFT** | 128 floats    | Accuracy, scale invariance          |
+| **SURF** | 64 floats     | Speed + accuracy (licensed)         |
+| **ORB**  | 32 binary     | Fast, open-source applications      |
+
 ## What Are Descriptors?
 
 Descriptors are numerical vectors (e.g. 32–128 dimensions) that describe the local neighbourhood around a keypoint. Think of them as “fingerprints” you can compare across images to match keypoints.
