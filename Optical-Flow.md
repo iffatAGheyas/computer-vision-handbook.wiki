@@ -113,3 +113,5 @@ cap.release()
 | **calcOpticalFlowPyrLK** | OpenCV function implementing Lucas–Kanade           |
 | **goodFeaturesToTrack**  | Finds corners suitable for tracking                 |
 | **Use Case**             | Object tracking, motion estimation, camera movement |
+
+
