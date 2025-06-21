@@ -235,4 +235,102 @@ Snapshots are saved in `tracking_snapshots/` with the object enclosed in a green
 | Simple and fast                     | Poor handling of scale changes                            |
 | Works using only colour histograms  | Struggles with occlusion or dramatic background changes   |
 | Effective for distinct colours      | Fails if the object’s appearance changes significantly   |
- 
+
+# 🔄 CamShift (Continuously Adaptive Mean-Shift) 
+CamShift builds on the Mean-Shift tracker by **automatically adapting the window size** and **estimating the object’s orientation**, making it robust to scale and rotation changes (e.g. a person moving closer or turning their head).
+
+---
+
+## 🔍 Key Differences: CamShift vs. Mean-Shift
+
+| Feature           | Mean-Shift            | CamShift (Adaptive)              |
+|-------------------|-----------------------|----------------------------------|
+| **Window size**     | Fixed                  | ✅ Resizes dynamically           |
+| **Object rotation** | Not handled            | ✅ Tracks orientation (angle)     |
+| **Output**          | New position only      | ✅ Position, size & angle        |
+
+---
+
+## ✅ Step-by-Step Code: CamShift Object Tracking 
+```python
+import cv2
+import os
+
+# 1. Load video
+cap = cv2.VideoCapture("baby.mp4")
+ret, frame = cap.read()
+if not ret:
+    raise RuntimeError("Failed to read the first frame")
+
+# 2. Initialise ROI and tracking window (x, y, w, h)
+x, y, w, h = 700, 300, 600, 600
+track_window = (x, y, w, h)
+
+# 3. Compute ROI histogram in HSV
+roi        = frame[y:y+h, x:x+w]
+hsv_roi    = cv2.cvtColor(roi, cv2.COLOR_BGR2HSV)
+roi_hist   = cv2.calcHist([hsv_roi], [0], None, [180], [0, 180])
+cv2.normalize(roi_hist, roi_hist, 0, 255, cv2.NORM_MINMAX)
+
+# 4. Setup termination criteria & output folder
+term_crit   = (cv2.TERM_CRITERIA_EPS | cv2.TERM_CRITERIA_COUNT, 10, 1)
+output_dir  = "camshift_snapshots"
+os.makedirs(output_dir, exist_ok=True)
+
+frame_count, snapshot_count = 0, 0
+snapshot_interval = 30
+
+# 5. Process video frames
+while True:
+    ret, frame = cap.read()
+    if not ret:
+        break
+
+    hsv       = cv2.cvtColor(frame, cv2.COLOR_BGR2HSV)
+    back_proj = cv2.calcBackProject([hsv], [0], roi_hist, [0, 180], 1)
+
+    # apply CamShift → returns new window & rotated box
+    ret_cs, track_window = cv2.CamShift(back_proj, track_window, term_crit)
+
+    # draw rotated box
+    pts     = cv2.boxPoints(ret_cs)
+    pts     = pts.astype(int)
+    result  = cv2.polylines(frame.copy(), [pts], True, (0, 255, 0), 2)
+
+    # save snapshot periodically
+    if frame_count % snapshot_interval == 0:
+        fname = f"frame_{frame_count:04d}.jpg"
+        cv2.imwrite(os.path.join(output_dir, fname), result)
+        snapshot_count += 1
+
+    # display
+    cv2.imshow("CamShift Tracking", result)
+    if cv2.waitKey(30) & 0xFF == 27:
+        break
+
+    frame_count += 1
+
+cap.release()
+cv2.destroyAllWindows()
+print(f"✅ Saved {snapshot_count} CamShift snapshots in '{output_dir}/'")
+```
+![image](https://github.com/user-attachments/assets/a1bc2d09-6499-405e-8263-7ebfad0b3168)
+
+## 🔍 What’s New in CamShift Code
+
+| Code Part          | What It Does                                              |
+|--------------------|-----------------------------------------------------------|
+| `cv2.CamShift()`     | Returns updated position, size and angle                  |
+| `cv2.boxPoints()`    | Converts that info into a rotated box                     |
+| `cv2.polylines()`    | Draws the rotated box (not just an axis-aligned rectangle) |
+
+---
+
+✅ **Summary Table**
+
+| Feature             | Benefit                                         |
+|---------------------|-------------------------------------------------|
+| **Adaptive window**   | Tracks zooming objects seamlessly               |
+| **Orientation-aware** | Handles rotating objects smoothly               |
+| **Histogram-based**   | Retains colour-based robustness like Mean-Shift |
+
