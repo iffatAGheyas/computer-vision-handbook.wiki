@@ -7,7 +7,7 @@ In Module 6, we explore techniques for understanding motion and processing video
 ## 📑 Contents
 
 1. [Optical Flow (Lucas–Kanade, Farneback)](https://github.com/iffatAGheyas/computer-vision-handbook/wiki/Optical-Flow)  
-2. [Background Subtraction](#background-subtraction)  
+2. [Background Subtraction](https://github.com/iffatAGheyas/computer-vision-handbook/wiki/Background-Subtraction)  
 3. [Object Tracking (Kalman Filters, Mean-Shift, CamShift)](#object-tracking-kalman-filters-mean-shift-camshift)  
 4. [Video Stabilisation](#video-stabilisation)  
 
