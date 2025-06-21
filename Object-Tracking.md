@@ -124,4 +124,92 @@ plt.show()
 | **Predict**        | Guess next state from current state           |
 | **Correct**        | Update guess based on observation             |
 | **Advantage**      | Smooth, noise-resistant tracking              |
+
+# 🎯 Object Tracking with Mean-Shift :contentReference[oaicite:0]{index=0}
+
+Mean-Shift is a simple, histogram-based tracking algorithm that locates an object by iteratively shifting a search window to maximize the similarity between the target’s appearance model (colour histogram) and the current frame.
+
+---
+
+## 🧠 How It Works (Plain English)
+
+1. **Select ROI**  
+   Choose an initial bounding box around the object in the first frame.
+
+2. **Build Appearance Model**  
+   Compute a colour histogram of the ROI in HSV space.
+
+3. **Back-Project Histogram**  
+   For each new frame, calculate a back-projection: a probability map showing how well each pixel matches the ROI histogram.
+
+4. **Mean-Shift Iteration**  
+   Apply the Mean-Shift algorithm to shift the window towards the region of highest probability—i.e. where the histogram best matches.
+
+---
+
+## 🐍 Step-by-Step Code: Mean-Shift Tracking
+```python
+import cv2
+import os
+
+# 1. Load video
+cap = cv2.VideoCapture("baby.mp4")
+ret, frame = cap.read()
+if not ret:
+    print("❌ Failed to read video")
+    cap.release()
+    exit()
+
+# 2. Initialise tracking window (x, y, w, h)
+x, y, w, h = 700, 300, 600, 600
+track_window = (x, y, w, h)
+
+# 3. Compute ROI histogram in HSV
+roi = frame[y:y+h, x:x+w]
+hsv_roi = cv2.cvtColor(roi, cv2.COLOR_BGR2HSV)
+roi_hist = cv2.calcHist([hsv_roi], [0], None, [180], [0, 180])
+cv2.normalize(roi_hist, roi_hist, 0, 255, cv2.NORM_MINMAX)
+
+# 4. Setup termination criteria and output folder
+term_crit = (cv2.TERM_CRITERIA_EPS | cv2.TERM_CRITERIA_COUNT, 10, 1)
+output_dir = "tracking_snapshots"
+os.makedirs(output_dir, exist_ok=True)
+
+frame_count = 0
+snapshot_interval = 30  # save every 30 frames
+snapshot_count = 0
+
+# 5. Process frames
+while True:
+    ret, frame = cap.read()
+    if not ret:
+        break
+
+    hsv = cv2.cvtColor(frame, cv2.COLOR_BGR2HSV)
+    back_proj = cv2.calcBackProject([hsv], [0], roi_hist, [0, 180], 1)
+
+    # apply Mean-Shift to get new window
+    ret, track_window = cv2.meanShift(back_proj, track_window, term_crit)
+    x, y, w, h = track_window
+
+    # draw bounding box
+    result = cv2.rectangle(frame.copy(), (x, y), (x+w, y+h), (0, 255, 0), 2)
+
+    # save snapshot periodically
+    if frame_count % snapshot_interval == 0:
+        filename = os.path.join(output_dir, f"frame_{frame_count:04d}.jpg")
+        cv2.imwrite(filename, result)
+        snapshot_count += 1
+
+    # display live result
+    cv2.imshow("Mean-Shift Tracking", result)
+    if cv2.waitKey(30) & 0xFF == 27:
+        break
+
+    frame_count += 1
+
+cap.release()
+cv2.destroyAllWindows()
+print(f"✅ Saved {snapshot_count} snapshots in '{output_dir}/'")
+```
  
