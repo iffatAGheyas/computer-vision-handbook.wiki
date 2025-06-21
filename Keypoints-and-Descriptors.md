@@ -57,3 +57,6 @@ plt.show()
 ![image](https://github.com/user-attachments/assets/4e65e86d-a8d8-42d3-b5b9-617aac83b571)
 
 ### 🐍 SIFT Example
+```python
+aaa
+```
