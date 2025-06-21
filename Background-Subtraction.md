@@ -1,4 +1,4 @@
-# 🎩 Background Subtraction :contentReference[oaicite:0]{index=0}
+# 🎩 Background Subtraction 
 
 Background subtraction is the process of separating moving foreground objects from a static background in a video.
 
