@@ -1,4 +1,4 @@
-# 🔑 Keypoints & Descriptors (SIFT, SURF, ORB) :contentReference[oaicite:0]{index=0}
+# 🔑 Keypoints & Descriptors (SIFT, SURF, ORB) 
 
 Discover how to locate distinctive points in images (keypoints), describe their local neighbourhoods (descriptors) and compare methods in terms of speed, invariance and licence.
 
