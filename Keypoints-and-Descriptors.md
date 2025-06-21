@@ -83,3 +83,13 @@ plt.axis("off")
 plt.show()
 ```
 Note: SIFT is available via opencv-contrib-python.
+
+### Descriptor Details
+
+| Feature             | ORB                 | SIFT               |
+|---------------------|---------------------|--------------------|
+| **Descriptor Size** | 32 or 64 dimensions | 128 floats         |
+| **Data Type**       | Binary              | Float32            |
+| **Matching Speed**  | Very fast           | Slower             |
+| **Rotation Invariance** | ✅               | ✅                 |
+| **Scale Invariance**    | ❌ (partial)      | ✅                 |
