@@ -72,7 +72,24 @@ plt.axis('off')
 plt.title('YOLOv8 Object Detection')
 plt.show()
 ```
-Example output: a bounding box around each detected object with class label and confidence score.
+_Example output: a bounding box around each detected object with class label and confidence score._
+
+### 🖼️ What You’ll See
+* YOLOv8 will detect the object(s) in your image (e.g., bird)
+
+* A bounding box with a label and confidence score, e.g.:
+```text
+bird 0.93
+```
+* The image will look something like this
 ![image](https://github.com/user-attachments/assets/53a95d5e-bc44-40ca-9484-d07443c68f0c)
 
 ![image](https://github.com/user-attachments/assets/df677f81-a081-4a25-b7de-710c259de2de)
+✅ **Key Benefits**
+
+| Feature           | Why It Matters                                   |
+|-------------------|--------------------------------------------------|
+| **Deep Learning**    | Learns rich object features                      |
+| **Real-time Speed**  | Suitable for video streams and live cameras      |
+| **Pretrained Models**| Works out-of-the-box on 80 COCO classes          |
+| **Multi-class**      | Detects birds, cars, people, and more            |
