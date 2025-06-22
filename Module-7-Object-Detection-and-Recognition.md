@@ -8,9 +8,12 @@ In Module 7, we cover techniques for locating and identifying objects within ima
 
 1. [HOG + SVM](#hog--svm)  
 2. [Viola–Jones Face Detector](#viola–jones-face-detector)  
-3. [Deep Learning Methods
+3. Deep Learning Methods
+
 3.1. YOLO
+
 3.2. SSD
+
 3.3. Faster R-CNN
 
 ---
