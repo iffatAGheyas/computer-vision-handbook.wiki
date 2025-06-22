@@ -171,10 +171,10 @@ plt.show()
 
 The model was evaluated on a test set of 10 images — 5 images of babies and 5 of dolls.
 
-However, the model predicted all test images as "Baby", meaning it failed to correctly classify any of the doll images. This highlights a common issue with small datasets and class imbalance, especially when training a CNN from scratch.
+However, the model predicted all test images as "Baby", failing to correctly classify any of the doll images. This highlights a common issue when using a very small dataset and training a CNN from scratch with only a few epochs.
 
-🧪 This was a toy model trained on a very small dataset (40 images total) over 15 epochs.
-With a larger, more balanced training set, better data augmentation, and more training epochs, the model’s ability to generalize would significantly improve.
+🧪 This was a toy model trained on just 40 images over 15 epochs.
+With a larger training set and more training epochs, the model would likely achieve significantly better generalization and accuracy.
 
 ![image](https://github.com/user-attachments/assets/b577737a-767d-49c3-9a87-fb2d31993cac)
 
