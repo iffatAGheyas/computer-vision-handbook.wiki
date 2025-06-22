@@ -146,7 +146,7 @@ plt.tight_layout()
 plt.show()
 ```
 
-📊###  Sample Output
+###  📊Sample Output
 
 ![image](https://github.com/user-attachments/assets/ee668e87-ebca-42b2-bdbc-a53a28ef70b5)
 
