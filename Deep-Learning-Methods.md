@@ -49,4 +49,30 @@ This will automatically download:
 
 * Required dependencies for PyTorch, OpenCV & visualization
 
+### 🧪 Example Code: Run YOLOv8 on an Image
+```python
+import cv2
+import matplotlib.pyplot as plt
+from ultralytics import YOLO
 
+# 1. Load the pre-trained YOLOv8n model (downloads automatically)
+model = YOLO('yolov8n.pt')
+
+# 2. Run inference on an image
+results = model('bird1.jpg', imgsz=640)
+
+# 3. Render detections on the image
+det_img = results[0].plot()
+
+# 4. Convert to RGB and display
+det_img = cv2.cvtColor(det_img, cv2.COLOR_BGR2RGB)
+plt.figure(figsize=(10, 6))
+plt.imshow(det_img)
+plt.axis('off')
+plt.title('YOLOv8 Object Detection')
+plt.show()
+```
+Example output: a bounding box around each detected object with class label and confidence score.
+![image](https://github.com/user-attachments/assets/53a95d5e-bc44-40ca-9484-d07443c68f0c)
+
+![image](https://github.com/user-attachments/assets/df677f81-a081-4a25-b7de-710c259de2de)
