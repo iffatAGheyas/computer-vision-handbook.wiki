@@ -1,5 +1,4 @@
-# 🔄 Pretrained Models & Transfer Learning :contentReference[oaicite:0]{index=0}
-
+# 🔄 Pretrained Models & Transfer Learning 
 ## 🧠 What Is a Pretrained Model?
 
 A **pretrained model** is a neural network that has already been trained on a large, generic dataset (e.g., ImageNet or COCO). It has learned:
@@ -147,7 +146,8 @@ plt.tight_layout()
 plt.show()
 ```
 
-📊 Sample Output
+📊###  Sample Output
+
 ![image](https://github.com/user-attachments/assets/ee668e87-ebca-42b2-bdbc-a53a28ef70b5)
 
 ## 🔧 How It Works
