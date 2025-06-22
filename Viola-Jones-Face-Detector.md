@@ -1,4 +1,4 @@
-# 😊 Viola–Jones Face Detection Algorithm :contentReference[oaicite:0]{index=0}
+# 😊 Viola–Jones Face Detection Algorithm 
 
 The Viola–Jones algorithm is a real-time object detection framework, best known for face detection. Introduced by Paul Viola and Michael Jones in 2001, it was the first practical face detector for consumer devices (webcams, digital cameras).
 
