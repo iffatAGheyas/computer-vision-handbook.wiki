@@ -39,6 +39,14 @@ YOLOv8 is the latest version of YOLO, developed by Ultralytics. It:
 
 Use YOLOv8 in a Jupyter notebook or Python script by installing the Ultralytics package:
 
-```bash
+```python
 # Install the ultralytics package (this downloads YOLOv8 weights too)
-pip install ultralytics
+!pip install ultralytics
+```
+This will automatically download:
+
+* The yolov8n.pt model (nano version — fast & lightweight)
+
+* Required dependencies for PyTorch, OpenCV & visualization
+
+
