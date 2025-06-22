@@ -50,6 +50,7 @@ testset/
 ├── Baby/
 └── Doll/
 ```
+
 ### 🏗️ Model Architecture
 
 | Layer                   | Output Shape     | # Parameters  |
@@ -167,6 +168,7 @@ for j in range(num_images, len(axes)):
 plt.tight_layout()
 plt.show()
 ```
+
 ### 🔍 3. Test Predictions & Output
 
 The model was evaluated on a test set of 10 images — 5 images of babies and 5 of dolls.
@@ -177,6 +179,7 @@ However, the model predicted all test images as "Baby", failing to correctly cla
 With a larger training set and more training epochs, the model would likely achieve significantly better generalization and accuracy.
 
 ![image](https://github.com/user-attachments/assets/b577737a-767d-49c3-9a87-fb2d31993cac)
+
 
 ### 📊 ✅ Summary Table
 
