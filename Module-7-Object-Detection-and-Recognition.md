@@ -16,5 +16,6 @@ In Module 7, we cover techniques for locating and identifying objects within ima
 
 3.3. Faster R-CNN
 
+4. Pretrained models and transfer learning
 ---
 
