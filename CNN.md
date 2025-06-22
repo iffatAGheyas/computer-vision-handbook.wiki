@@ -20,6 +20,7 @@ A Convolutional Neural Network (CNN) learns hierarchical feature representations
 - **Pooling layers** downsample spatial dimensions, reducing computation.  
 - **Fully connected layers** perform high-level reasoning and classification.
 
+
 ### 📦 Typical CNN Pipeline
 
 ```text
@@ -33,6 +34,7 @@ Input Image → [ Conv → ReLU → Pool ] × N → Flatten → Dense → Output
 | **MaxPooling2D** | Reduce feature map size (downsampling)   |
 | **Flatten**      | Convert 2D maps to 1D feature vector     |
 | **Dense**        | Final classifier (outputs class scores)  |
+
 
 
 ## 🧪2. Project: Image Classification with CNNs (From Scratch) 
@@ -61,6 +63,7 @@ testset/
 | Dropout (0.5)           | (128)            | 0             |
 | Dense (2 units)         | (2)              | 258           |
 | **Total Params**        | —                | **7.39 M**    |
+
 
 📈 Training accuracy reached **100%** in 15 epochs.
 
