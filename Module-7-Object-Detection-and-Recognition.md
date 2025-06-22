@@ -12,7 +12,7 @@ In Module 7, we cover techniques for locating and identifying objects within ima
 
 3.1. [YOLO](https://github.com/iffatAGheyas/computer-vision-handbook/wiki/YOLO)
 
-3.2. SSD (https://github.com/iffatAGheyas/computer-vision-handbook/wiki/SSD)
+3.2. [SSD](https://github.com/iffatAGheyas/computer-vision-handbook/wiki/SSD)
 
 3.3. Faster R-CNN
 
