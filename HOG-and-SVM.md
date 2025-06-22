@@ -1,4 +1,4 @@
-# 🧭 HOG + SVM for Object Detection :contentReference[oaicite:0]{index=0}
+# 🧭 HOG + SVM for Object Detection 
 
 Histogram of Oriented Gradients (HOG) paired with a linear Support Vector Machine (SVM) forms a fast, shape-based detector—particularly effective for pedestrian detection in surveillance and robotics.
 
