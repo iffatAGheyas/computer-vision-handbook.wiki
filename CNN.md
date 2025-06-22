@@ -37,6 +37,7 @@ Input Image → [ Conv → ReLU → Pool ] × N → Flatten → Dense → Output
 
 
 
+
 ## 🧪2. Project: Image Classification with CNNs (From Scratch) 
 
 ### Task: Build a custom CNN to distinguish Baby vs Doll images.
@@ -64,6 +65,7 @@ testset/
 | Dropout (0.5)           | (128)            | 0             |
 | Dense (2 units)         | (2)              | 258           |
 | **Total Params**        | —                | **7.39 M**    |
+
 
 
 📈 Training accuracy reached **100%** in 15 epochs.
@@ -168,6 +170,7 @@ for j in range(num_images, len(axes)):
 plt.tight_layout()
 plt.show()
 ```
+
 
 ### 🔍 3. Test Predictions & Output
 
