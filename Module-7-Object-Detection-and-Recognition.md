@@ -13,24 +13,3 @@ In Module 7, we cover techniques for locating and identifying objects within ima
 
 ---
 
-### HOG + SVM
-
-*(Classic pipeline: compute Histograms of Oriented Gradients, train a linear SVM to detect objects.)*
-
----
-
-### Viola–Jones Face Detector
-
-*(Rapid, cascade‐classifier approach for real-time face detection.)*
-
----
-
-### Deep Learning Methods (YOLO, SSD, Faster R-CNN)
-
-*(Modern end-to-end CNN architectures for high-accuracy, real-time detection.)*
-
----
-
-### Pretrained Models & Transfer Learning
-
-*(How to fine-tune existing detection networks on new object categories with minimal data.)*  
