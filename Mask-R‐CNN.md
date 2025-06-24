@@ -1,4 +1,4 @@
-# 🧠 Semantic & Instance Segmentation with Mask R-CNN :contentReference[oaicite:0]{index=0}
+# 🧠 Semantic & Instance Segmentation with Mask R-CNN 
 
 Mask R-CNN extends Faster R-CNN by adding pixel-level segmentation, so it can perform both:
 
