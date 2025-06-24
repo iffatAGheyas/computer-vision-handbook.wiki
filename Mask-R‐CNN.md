@@ -172,3 +172,77 @@ print(f"✅ Segmented image (with larger labels) written to {output_pdf}")
 | **Dataset**      | COCO (91 classes including person, car, cat, etc.)       |
 | **Output Format**| Image with overlaid masks, bounding boxes, and labels    |
 | **Use Cases**    | Medical imaging, autonomous vehicles, robotics, video analysis |
+
+## 🖼️ Output Example
+
+*Mask R-CNN Instance Segmentation*  
+![image](https://github.com/user-attachments/assets/8d72794f-3521-4b53-b2ac-428ea3b15ca1)
+![image](https://github.com/user-attachments/assets/0c3e37fc-5883-4563-b83a-4a14366c1af8)
+
+
+The result shows:  
+- 🎨 Colored masks for each object  
+- 🟦 Blue bounding boxes  
+- 🏷️ Bold class names and confidence scores (e.g., `person: 0.98`) :contentReference[oaicite:0]{index=0}
+
+---
+
+## 💾 Output Saved As
+
+```bash
+output.pdf
+```
+## ⚠️ Observations & Misclassifications in Mask R-CNN Output
+
+During testing, the pretrained Mask R-CNN model (`maskrcnn_resnet50_fpn`) was applied to two real-world images using PyTorch and TorchVision. While it successfully generated masks and bounding boxes, it made some notable classification errors.
+
+---
+
+### 🧪 Examples from Output
+
+| Image         | Detected Class | Actual Object | Confidence |
+|---------------|----------------|---------------|------------|
+| `image1.jpg`  | horse          | dog           | 0.60+      |
+| `image2.jpg`  | bottle         | girl/person   | 0.65       |
+
+> 📌 **Note:** The girl was incorrectly labeled as a **bottle**, and the dog was misclassified as a **horse**.
+
+---
+
+### ❓ Why Did This Happen?
+
+These errors are common when using pretrained models without fine-tuning. Here’s why:
+
+| Cause                          | Explanation                                                                                                                                                                                                                                   |
+|--------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 🎨 **Model is not fine-tuned**     | The model is trained on a generic dataset (COCO), not on your specific images or domain. Without task-specific training, accuracy suffers.                                                                                                    |
+| 🤔 **Ambiguous context**           | The dog might resemble a horse due to size, colour, or pose. Similarly, the model mistook a person for a bottle because of background clutter or bounding-box overlap.                                                                       |
+| 🏷️ **Semantic mislabeling**        | The model may detect a region but assign the wrong class due to lack of context. For example, if the shape of a bottle overlaps with a hand, misclassification can occur.                                                                    |
+| 🍀 **Semantic annotation challenge**| Training Mask R-CNN properly requires pixel-level ground-truth masks (not just bounding boxes). Each pixel must be labeled with its correct class. Without high-quality annotated data, the model can’t learn precise boundaries.           |
+| 🖼️ **Lighting & posture issues**    | Shadows, blur, or unusual object poses (e.g. person crouching) can confuse detection and classification networks.                                                                                                                           |
+
+---
+
+### ✅ What You Can Do to Improve Accuracy
+
+| Solution                                            | Benefit                                                            |
+|-----------------------------------------------------|--------------------------------------------------------------------|
+| 🎨 **Fine-tune on your own annotated dataset**        | Learns task-specific object classes and appearances                |
+| 🖼️ **Add more diverse training samples**              | Improves robustness to different backgrounds and angles            |
+| 🏷️ **Use semantic segmentation tools**                 | Annotate training images with pixel-wise masks                     |
+| 🔍 **Increase confidence threshold**                   | Filters out low-confidence, noisy predictions                      |
+| 🚀 **Try upgraded models like `maskrcnn_swin_t`**      | Improves accuracy with stronger feature extractors                 |
+
+---
+
+### 📝 Summary
+
+The pretrained Mask R-CNN model performs well at generating object masks, but classification accuracy can be weak on unseen or unusual images.
+
+Even though “girl” is not a class in COCO, she should be detected as “person”. When the label is instead predicted as “bottle”, it highlights a failure of context understanding—not necessarily a missing class.
+
+✅ **This highlights the need for:**
+
+- Fine-tuning on task-specific datasets  
+- Pixel-accurate annotations (semantic masks)  
+- Testing and threshold adjustments before deploying in real-world applications  
