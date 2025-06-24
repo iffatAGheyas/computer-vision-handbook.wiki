@@ -105,4 +105,4 @@ You can use this model for:
 | **Key Feature**   | Skip connections for detail recovery                |
 | **Best Used In**  | Medical imaging, remote sensing, road-scene parsing |
 
-### Click here for Semantic & Instance Segmentation with Mask R-CNN.
+### Click [here](https://github.com/iffatAGheyas/computer-vision-handbook/wiki/Mask-R%E2%80%90CNN) for Semantic & Instance Segmentation with Mask R-CNN.
