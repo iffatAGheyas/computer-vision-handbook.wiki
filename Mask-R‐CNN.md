@@ -161,3 +161,14 @@ plt.close(fig)
 print(f"✅ Segmented image (with larger labels) written to {output_pdf}")
 
 ```
+
+## 📊 Summary of the Above Full Code
+
+| Concept          | Description                                              |
+|------------------|----------------------------------------------------------|
+| **Model**        | `maskrcnn_resnet50_fpn` (pretrained on COCO)             |
+| **Framework**    | PyTorch + TorchVision                                    |
+| **Tasks**        | Bounding boxes, class labels, pixel-wise instance masks  |
+| **Dataset**      | COCO (91 classes including person, car, cat, etc.)       |
+| **Output Format**| Image with overlaid masks, bounding boxes, and labels    |
+| **Use Cases**    | Medical imaging, autonomous vehicles, robotics, video analysis |
