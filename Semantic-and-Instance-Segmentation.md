@@ -39,3 +39,12 @@ U-Net has a U-shaped design, consisting of:
 Input → [Conv → ReLU → MaxPool] … → Bottleneck → [UpConv → Concat → Conv] → Output
 ```
 _✅Skip connections help preserve edge details that would otherwise be lost during downsampling._
+
+## 📥 Input / Output
+
+**Input:** RGB or grayscale image  
+**Output:** Pixel-wise prediction map (same width × height as input)
+
+Each pixel is labelled with:  
+- A **class** (e.g., background, cat, road)  
+- Or a **binary mask** (foreground vs background)  
