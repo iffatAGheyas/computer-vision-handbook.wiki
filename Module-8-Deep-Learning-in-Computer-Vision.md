@@ -8,6 +8,6 @@ Deep learning has transformed how we process and understand visual data. In Modu
 
 1. [CNN Architecture Fundamentals](#cnn-architecture-fundamentals)  
 2. [Image Classification with CNNs](#image-classification-with-cnns)  
-3. [Semantic & Instance Segmentation (U-Net, Mask R-CNN)](#semantic--instance-segmentation-u-net-mask-r-cnn)  
+3. [Semantic & Instance Segmentation (U-Net, Mask R-CNN)](https://github.com/iffatAGheyas/computer-vision-handbook/wiki/Semantic-and-Instance-Segmentation)  
 4. [OCR, Face Recognition & Medical Imaging](#ocr-face-recognition--medical-imaging)  
 
