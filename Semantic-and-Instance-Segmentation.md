@@ -38,4 +38,4 @@ U-Net has a U-shaped design, consisting of:
 ```text
 Input → [Conv → ReLU → MaxPool] … → Bottleneck → [UpConv → Concat → Conv] → Output
 ```
-✅_ Skip connections help preserve edge details that would otherwise be lost during downsampling._
+_✅Skip connections help preserve edge details that would otherwise be lost during downsampling._
