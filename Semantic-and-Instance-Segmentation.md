@@ -104,3 +104,5 @@ You can use this model for:
 | **Output**        | Segmentation mask (same size as input)              |
 | **Key Feature**   | Skip connections for detail recovery                |
 | **Best Used In**  | Medical imaging, remote sensing, road-scene parsing |
+
+### Click here for Semantic & Instance Segmentation with Mask R-CNN.
