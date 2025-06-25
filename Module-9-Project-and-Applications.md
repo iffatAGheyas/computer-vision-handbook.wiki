@@ -39,6 +39,13 @@ Below is an example of how the annotation interface looked:
 ```text
 1 0.471743 0.335897 0.231190 0.145299
 0 0.714493 0.629060 0.238896 0.588034
-```text
 
-aaaa
+This file has two lines because two objects were annotated in the image.
+
+| Column | Meaning          | Notes                                                                 |
+|--------|------------------|-----------------------------------------------------------------------|
+| 1st    | `class_id`       | Integer index of the object’s class: `0` → person, `1` → dog          |
+| 2nd    | `x_center_norm`  | x-coordinate of the box center, normalized to image width (0–1)       |
+| 3rd    | `y_center_norm`  | y-coordinate of the box center, normalized to image height (0–1)      |
+| 4th    | `width_norm`     | Width of the bounding box, normalized to image width (0–1)            |
+| 5th    | `height_norm`    | Height of the bounding box, normalized to image height (0–1)          |
