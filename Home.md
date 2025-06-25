@@ -52,7 +52,9 @@ Dive into the world of Computer Vision through a hands-on, module-based programm
 ### 🤖 [Module 8: Deep Learning in Computer Vision](wiki/Module-8-Deep-Learning-in-Computer-Vision)
 - CNN architecture fundamentals  
 - Image classification with CNNs  
-- Semantic & instance segmentation (U-Net, Mask R-CNN)  
+- Semantic & instance segmentation (U-Net, Mask R-CNN)
+-Zero-shot classification using CLIP
+-Few-shot classification with frozen backbone (ResNet)  
   
 
 ### 🛠️ [Module 9: Project & Applications](wiki/Module-9-Project-and-Applications)
