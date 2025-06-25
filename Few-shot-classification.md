@@ -128,3 +128,25 @@ with PdfPages(PDF_OUT) as pdf:
 print(f"✅ Done → wrote few-shot results to {PDF_OUT}")
 ```
 
+## 🖼️ Visualization of Test Results
+
+Each test image is labeled with:  
+- **Actual class** (from test folder)  
+- **Predicted class** (based on nearest prototype)  
+
+All outputs are saved to:
+
+```bash
+fewshot_results.pdf
+```
+## 📌 Sample Predictions (Visualized)
+![image](https://github.com/user-attachments/assets/a2d0a17d-23af-4974-8fe7-c3b72575e4be)
+![image](https://github.com/user-attachments/assets/ba5263fd-bf8a-446f-a87c-2a9e49708cd7)
+![image](https://github.com/user-attachments/assets/5bf2d473-a5a3-4641-b737-9b0da66156e7)
+![image](https://github.com/user-attachments/assets/9ed60011-e4bb-4882-80f2-09e2b04b4566)
+![image](https://github.com/user-attachments/assets/ca6c08e6-29c2-4a98-bcb9-beb91b46eaa1)
+![image](https://github.com/user-attachments/assets/c1526be9-7331-4204-96a8-90916f120b3d)
+![image](https://github.com/user-attachments/assets/11c1ca56-cce7-4765-bbab-b8f952ea8f5d)
+![image](https://github.com/user-attachments/assets/46360a0d-88b7-417c-b535-c729245bb39a)
+![image](https://github.com/user-attachments/assets/2baacf03-46f1-4ddc-a2a6-6a60b02fd223)
+![image](https://github.com/user-attachments/assets/dd7b2a2e-5ab9-45c9-a645-51d401c5a422)
