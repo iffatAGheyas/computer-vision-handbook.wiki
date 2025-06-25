@@ -53,13 +53,12 @@ Dive into the world of Computer Vision through a hands-on, module-based programm
 - CNN architecture fundamentals  
 - Image classification with CNNs  
 - Semantic & instance segmentation (U-Net, Mask R-CNN)  
-- OCR, face recognition, medical imaging  
+  
 
 ### 🛠️ [Module 9: Project & Applications](wiki/Module-9-Project-and-Applications)
 - Select a mini-project (e.g. real-time object tracker)  
 - Dataset selection and preparation  
 - Model training, evaluation and optimisation  
-- Deployment best practices  
 
 ---
 
