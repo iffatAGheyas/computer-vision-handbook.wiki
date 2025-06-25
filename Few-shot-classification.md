@@ -14,3 +14,30 @@ Instead of training a deep classifier from scratch, we:
 - Classify test images by comparing their features to the support embeddings  
 
 This method is often called a **prototypical classifier**.  
+
+## 🧠 Key Concepts
+
+| Concept       | Description                                           |
+|---------------|-------------------------------------------------------|
+| 📦 Backbone     | Pretrained ResNet50 (frozen) used to generate features |
+| 🧪 Support Set  | A few labeled images per class                        |
+| 🎯 Prototypes   | Average embedding per class                            |
+| 🔍 Prediction   | Test image is assigned the label of the nearest prototype |
+
+---
+
+## 🛠️ Dataset
+
+```bash
+trainingset/
+├── dog/
+└── person/
+
+testset/
+├── dog/
+└── person/
+```
+
+* ✅ Support set (few images per class) in trainingset/
+
+* ✅ Test set to evaluate generalization in testset/
