@@ -244,3 +244,14 @@ Your full visualization is saved as:
 ```bash
 outputs.pdf
 ```
+✅ **Summary**
+
+| Step             | Details                                                    |
+|------------------|------------------------------------------------------------|
+| **Model**          | YOLOv8n (nano) pretrained on COCO                         |
+| **Classes**        | dog, person                                               |
+| **Training data**  | 50 training + 16 validation images per class              |
+| **Test data**      | 6 images (final evaluation)                               |
+| **Annotation tool**| [MakeSense.ai](https://www.makesense.ai/)                 |
+| **Output**         | Annotated predictions PDF (`outputs.pdf`)                 |
+| **Goal Achieved**  | ✅ Real-time detector trained via transfer learning        |
