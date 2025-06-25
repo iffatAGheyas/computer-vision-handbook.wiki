@@ -64,3 +64,13 @@ This file has two lines because two objects were annotated in the image.
   - **Box size** = `(0.2389 × W, 0.5880 × H)`
 
 _All coordinates are fractions of the full image dimensions, which makes the same `.txt` file usable regardless of the actual pixel size of each image._  
+
+## 📁 Directory Layout
+
+```bash
+├── trainingset/    # 50 training images
+├── labels/         # 50 YOLO-format .txt files
+├── val/            # 16 validation images
+├── labels_val/     # 16 matching .txt files
+├── test/           # 6 final test images
+└── data.yaml       # defines class names and folder paths
