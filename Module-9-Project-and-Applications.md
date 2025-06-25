@@ -39,6 +39,7 @@ Below is an example of how the annotation interface looked:
 ```text
 1 0.471743 0.335897 0.231190 0.145299
 0 0.714493 0.629060 0.238896 0.588034
+```
 
 This file has two lines because two objects were annotated in the image.
 
@@ -49,3 +50,17 @@ This file has two lines because two objects were annotated in the image.
 | 3rd    | `y_center_norm`  | y-coordinate of the box center, normalized to image height (0–1)      |
 | 4th    | `width_norm`     | Width of the bounding box, normalized to image width (0–1)            |
 | 5th    | `height_norm`    | Height of the bounding box, normalized to image height (0–1)          |
+
+## What That Means
+
+- **Line 1**: `1 0.471743 0.335897 0.231190 0.145299`
+  - **Class** = `1` → dog  
+  - **Center** at `(0.4717 × W, 0.3359 × H)`  
+  - **Box size** = `(0.2312 × W, 0.1453 × H)`
+
+- **Line 2**: `0 0.714493 0.629060 0.238896 0.588034`
+  - **Class** = `0` → person  
+  - **Center** at `(0.7145 × W, 0.6291 × H)`  
+  - **Box size** = `(0.2389 × W, 0.5880 × H)`
+
+_All coordinates are fractions of the full image dimensions, which makes the same `.txt` file usable regardless of the actual pixel size of each image._  
