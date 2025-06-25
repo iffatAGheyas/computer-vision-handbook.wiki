@@ -150,3 +150,21 @@ fewshot_results.pdf
 ![image](https://github.com/user-attachments/assets/46360a0d-88b7-417c-b535-c729245bb39a)
 ![image](https://github.com/user-attachments/assets/2baacf03-46f1-4ddc-a2a6-6a60b02fd223)
 ![image](https://github.com/user-attachments/assets/dd7b2a2e-5ab9-45c9-a645-51d401c5a422)
+✅ **Summary Table**
+
+| Feature         | Value                                                |
+|-----------------|------------------------------------------------------|
+| **Model Type**    | Few-shot classification (nonparametric)              |
+| **Backbone**      | ResNet50 (frozen, pretrained on ImageNet)            |
+| **Classes**       | `dog`, `person`                                      |
+| **Classifier**    | Prototype distance (L2)                              |
+| **Output Format** | PDF report of predictions                            |
+
+---
+
+## 🔍 Advantages of Few-Shot Learning
+
+- ✅ **Fast setup** — No training loop required  
+- ✅ **Robust** — Works with small datasets  
+- ✅ **Reusable** — Easily extended to new classes  
+- ❌ **Limitation** — Doesn’t improve unless prototypes are updated or more data is provided  
