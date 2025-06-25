@@ -123,3 +123,21 @@ with PdfPages(PDF_OUT) as pdf:
 print(f"✅ Done — wrote zero-shot results to {PDF_OUT}")
 ```
 
+## 📸 Annotated Predictions
+
+Each test image was labeled with:
+
+- **Actual class** (based on the folder name)  
+- **Predicted class** by CLIP  
+- Saved in: `results_zeroshot.pdf`  
+
+![image](https://github.com/user-attachments/assets/dc436597-41ea-48a9-88f9-16d5b49f038f)
+![image](https://github.com/user-attachments/assets/039a3d5d-09c0-4035-901a-6da4824e0def)
+![image](https://github.com/user-attachments/assets/a35da647-8dd0-445e-96fb-71ff7647d513)
+![image](https://github.com/user-attachments/assets/c91aaef2-0820-4855-9e58-ba5d2c1b58f8)
+![image](https://github.com/user-attachments/assets/8a0d93f6-a2cd-44f3-a550-caf79d6b4403)
+![image](https://github.com/user-attachments/assets/163d53b9-7430-4978-92c8-50cfc375679f)
+![image](https://github.com/user-attachments/assets/08b81692-40de-40d3-b919-b7689e6b66ba)
+![image](https://github.com/user-attachments/assets/4d95436d-ef28-46d9-ba44-ac15b8021d0c)
+![image](https://github.com/user-attachments/assets/ec7e3186-fdb6-470c-ab9c-8bf58ff1489f)
+![image](https://github.com/user-attachments/assets/c7fbb6fe-0598-499e-a0ce-a3ef12547770)
