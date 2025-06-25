@@ -141,3 +141,24 @@ Each test image was labeled with:
 ![image](https://github.com/user-attachments/assets/4d95436d-ef28-46d9-ba44-ac15b8021d0c)
 ![image](https://github.com/user-attachments/assets/ec7e3186-fdb6-470c-ab9c-8bf58ff1489f)
 ![image](https://github.com/user-attachments/assets/c7fbb6fe-0598-499e-a0ce-a3ef12547770)
+
+✅ **Summary Table**
+
+| Feature         | Description                                    |
+|-----------------|------------------------------------------------|
+| **Model**         | CLIP (ViT-B/32) via HuggingFace                |
+| **Task**          | Zero-shot classification (no training images used) |
+| **Prompt Style**  | `"a photo of a [class]"`                       |
+| **Classes**       | Dog, Person                                    |
+| **Output**        | PDF report of all predictions                  |
+
+---
+
+## 🧠 Key Takeaways
+
+- CLIP generalizes from **language to vision**  
+- You don’t need to retrain the model — just supply **text labels**  
+- This allows building powerful **classifiers from natural language**, useful in:  
+  - Low-data environments  
+  - Fast prototyping  
+  - Multi-modal systems  
